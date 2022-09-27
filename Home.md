@@ -1,6 +1,6 @@
 ## Table of Contents
 * [Goals and Roadmap](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Goals-and-Roadmap)
-* TBD
+* [Personas](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Personas)
   
 ## Quick Description
 TBD

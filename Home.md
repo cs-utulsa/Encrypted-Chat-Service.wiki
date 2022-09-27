@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Goals and Roadmap](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Goals-and-Roadmap)
 * [Personas](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Personas)
+* [Minimum Viable Product Architecture](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Minimum-Viable-Product-Architecture)
   
 ## Quick Description
 TBD

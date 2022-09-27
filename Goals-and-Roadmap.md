@@ -3,7 +3,7 @@
 
 Cloud based or SMS chat services can be breached. For cloud, should there be a breach of the cloud server all of the data within can be leaked. SMS messages can be intercepted or read by your carrier.
 
-This app is build for more secure communication when needed. It is a peer to peer chat services using TCP. What encryption algorithm and other details we can discuss.
+This app is built for more secure communication when needed. It is a peer to peer chat services using TCP. What encryption algorithm and other details we can discuss.
 
 ### Roadmap:
 

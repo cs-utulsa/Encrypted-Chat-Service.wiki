@@ -1,5 +1,7 @@
 ## Goal
 For our MVP, we need to get basic chat functionality up and running. It will be unencrypted at first and done via the console. For this we will use three classes. First is the chat class. This class will do the actual running of our service and use the methods from the other two. Second is the client class. Here, we will have the functionality to attempt a connection. It should try a few times, then we switch to the server class. Finally is the server class. For this class, we will have a active listen on the designated port. When a connection comes in, the server class must complete the connection before handing back to the chat class. 
+## Data Flow Diagram
+
 ## Design
 ### Server Class
 As talked about above, this class performs an active listen. It should get the port to listen on from the chat class. It listens until there is a timeout (1 minute) or a connection can be made. When a connection comes in, this class needs to complete the connection and pass it back to the chat class. This class' constructor should take the port as an int for arguments. 

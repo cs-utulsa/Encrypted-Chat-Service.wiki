@@ -5,4 +5,6 @@
 ## Persona 2: Adam in Security
 TBD
 ## Persona 3: Joe the Consumer
-TBD  
+**Background:** Joe is moderately technical. He has done some light coding occasionally and built his own computer. He is also a large influencer and social media presence. Unfortunately for Joe, he finds himself in a legal dispute. The matter is a very delicate and private one. He has been sending messages via a cloud messaging service with his lawyer. This service has just had a data breach, and the information in the messages he sent could do massive damage to his case and appearance. Luckily for Joe, he had not yet sent over legal documents in this service. 
+    
+**Need:** To prevent something like this from happening again, Joe wants a secure messaging application. When communicating with his lawyer, he wants feel confident the messages are confidential and secure. In these communications, Joe also wants to sent images and files as needed.   

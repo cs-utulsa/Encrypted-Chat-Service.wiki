@@ -4,7 +4,7 @@ Cloud based or SMS chat services can be breached. For cloud, should there be a b
 
 This app is built for more secure communication when needed. It is a peer to peer chat services using TCP. What encryption algorithm and other details we can discuss.
 
-### Roadmap:
+### Roadmap
 
 MVP: Basic TCP chat between two hosts. Console based
 

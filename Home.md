@@ -4,7 +4,7 @@
 * [Minimum Viable Product Architecture](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Minimum-Viable-Product-Architecture)
   
 ## Quick Description
-TBD
+Goal is to create a secure peer to peer chat service. Using TCP, two clients will connect. All communications will be encrypted for security. This app is designed not for use as a primary chat service, but as a secondary line for sensitive communications. Encryption will be done dynamically using a handshake before the exchange of messages. Messages and contacts will only be stored in a encrypted format, if at all. A file transfer system will also be implemented for additional secure communication. 
 
 ## Members
 [Conner Tucker](https://github.com/tuckplace) - Product Owner  

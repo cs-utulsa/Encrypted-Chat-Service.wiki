@@ -27,4 +27,4 @@ Methods:
 * public String getIP() - Returns IP address.  
 * public null setIP(String IP) - Sets the IP value to the one in the parameter. 
 ### Chat Class
-See above description. Needs to have a runnable main method and utilize the other two classes. When messages are being sent back and fourth, need names in front to tell who said what. Messages sent by local user should have "Local:" before them when printing. Messages sent by remote user should have "Remote:" before them when printing.
+See [above description](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Minimum-Viable-Product-Architecture#chat-class). Needs to have a runnable main method and utilize the other two classes. When messages are being sent back and fourth, need names in front to tell who said what. Messages sent by local user should have "Local:" before them when printing. Messages sent by remote user should have "Remote:" before them when printing.

@@ -12,4 +12,19 @@ Here, we need a class to utilize the two above. This class must contain a main m
   
 When we want to move onto the server class, we should call it's connect method (see below) and pass the port. Should this return null, we need to prompt the user to inform them. From here, they should be able to chose to re-try or exit. If the option to re-try is selected, the class should effectively restart. When we get a connected socket back from the client or server class, we need to begin sending messages. It should be done in the console. Messages should continue to be sent back and fourth until the user inputs "EXIT". When one user inputs EXIT, it should be transmitted and cause both to users to exit.
 ## Methods & Headers
-TBD
+### Server Class
+Constructor: Needs parameter for port to listen on.  
+Methods:  
+* public socket connect() - Returns the socket if a connection is made. Returns null if no connection is made.  
+* public int getPort() - Returns port.  
+* public null setPort(int port) - Sets the port value to the one in the parameter. 
+### Client Class
+Constructor: Needs parameter for port and IP address to connect to.  
+Methods:  
+* public socket connect() - Returns the socket if a connection is made. Returns null if no connection is made.  
+* public int getPort() - Returns port.  
+* public null setPort(int port) - Sets the port value to the one in the parameter. 
+* public String getIP() - Returns IP address.  
+* public null setIP(String IP) - Sets the IP value to the one in the parameter. 
+### Chat Class
+See above description. Needs to have a runnable main method and utilize the other two classes. When messages are being sent back and fourth, need names in front to tell who said what. Messages sent by local user should have "Local:" before them when printing. Messages sent by remote user should have "Remote:" before them when printing.

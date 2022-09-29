@@ -13,4 +13,4 @@ Goal is to create a secure peer to peer chat service. Using TCP, two clients wil
 [Joel Roth](https://github.com/JR1178) - Backend Development  
 [Eliga Franks](https://github.com/EWFranks) - Backend Development  
 [Declan Oberzan](https://github.com/doberzan) - Backend Development  
-[James Piangno](https://github.com/piangno) - Backend Development  
+[Sian Tuang](https://github.com/piangno) - Backend Development  

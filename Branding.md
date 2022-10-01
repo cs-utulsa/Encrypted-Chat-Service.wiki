@@ -6,7 +6,7 @@
 
 ### Fonts
 - Main logo font: Mokoto (Canva)
-- Document Header font: Lucida Console (Bold, EC Green)
+- Document Header font: OCRB (Bold, EC Green)
 - Document Text Font: Segoe UI (Word)
 
 ### Document formats

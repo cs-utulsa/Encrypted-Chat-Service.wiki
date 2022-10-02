@@ -40,6 +40,10 @@ Estimated Stories with Priority:
 * Research - Priority 3
   * File Transfer Options - Small
   * File Transfer Encryption - Medium
+* Testing - Priority 4
+  * Windows Testing
+  * Linux Testing (Wine)
+  * Mac Testing (x86)
 ## Feature Release 3: File Transfer
 Estimated Effort: Large
 Estimated Stories with Priority:

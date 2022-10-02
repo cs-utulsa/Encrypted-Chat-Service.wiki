@@ -5,6 +5,11 @@ Modern day chat services, such as google chat or whatsapp, claim to be end to en
 For everyday communication, these cloud based services are great. However, for more secure or sensitive messages they fall short. Here is where this application comes in. Our goal in creating this is a secondary, very secure, line of communication. One which is immune to large data breaches. Once complete, it should also feature file transfer, group chats and more. In a corporate environment, this service could be used for sending sensitive files, such as certificates or documents containing PII, as well as messages which are of a sensitive nature. For the everyday consumer, it could be used for secure communication with family members, friends or companies they need to submit sensitive data to. An example would be a consumer trying to communicate with their lawyer. With use of this app in place, communication and information will be secure.
 
 In this application, we plan to use TCP. This internet protocol features reliable delivery of messages and error detection. Today it is the gold standard of communication protocols. To avoid the dangers of a cloud server, this chat service will be peer to peer connection based. Alongside TCP, we plan to use elliptic curve encryption to establish a secure connection and protected all messages being sent. When a communication link is being established, elliptic curve comes into play. Before any messages can be sent, it carries out a handshake between the two clients to ensure the connection is secure, data sent will be encrypted and the encryption used every time a new connection is made is unique. These features will make for a secure service everyone from an average user to a security professional can use and trust.  
+  
+### Hardware and Software Support
+Platforms: Microsoft Windows 10 or newer.
+Hardware: x86 Based CPU with at least 4 cores.
+Languages: English
 
 ### Roadmap
 

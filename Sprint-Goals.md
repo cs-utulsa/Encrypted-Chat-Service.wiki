@@ -1,6 +1,6 @@
 ## Sprint 1
 Goals: Basic, working, unencrypted chat service used via the terminal.   
-Stories (Priority/Effort/Assignee:
+Stories (Priority/Effort/Assignee):
 * Create Architecture - P1 - M - Conner
 * Review Architecture - P2 - S - All
 * Create Personas - P3 - S - Conner & Kate

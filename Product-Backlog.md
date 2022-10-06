@@ -66,12 +66,19 @@ Estimated Effort: Large
 Estimated Stories with Priority:
 * Documentation - Priority 1
   * Document Architecture - Medium
+    * Need to create the architecture to add a GUI onto our chat service. Will cover all parts that need to be coded and modify the Chat class. 
   * Create Sprint Document - Small
+    * Update sprint document will all information for this sprint.
 * Coding Stories - Priority 2
   * GUI Testing - Medium
+    * Ensure GUI has full functionality. Can handle invalid inputs, errors and is easy to use.
   * File Encoder/Decoder - Medium
+    * Class to encode/decode files before sending. Used to go from a file object to something that can be sent as a message payload.
   * File Receiver - Medium
+    * Class to receive a file.
   * File Sender - Medium
+    * Class used to send a file.
 * Research - Priority 3
   * File Transfer Encryption - Small
+    * Finish gathering information on how a file can encrypted. Need a decision here on what will be used.
   * Encrypted File Storage - Medium

@@ -19,15 +19,23 @@ Estimated Effort: Medium
 Estimated Stories with Priority:
 * Documentation - Priority 1
   * Document Architecture - Medium
+    * Need to create the architecture to add encryption onto our chat service. Will cover all parts that need to be coded. 
   * Create Sprint Document - Small
+    * Create new sprint document with information from this sprint/
 * Coding Stories - Priority 2
   * Chat Testing - Small
+    * Need to push chat class to it's limits. Make sure it can handle invalid inputs, connection drops and more.
   * Server Testing - Small
+    * Need to test server class fully. Should be able to handle invalid inputs and act as expected.
   * Client Testing - Small
+    * Client class must be fully functional. Able to handle invalid inputs, a failed connection and more.
   * Encryption Class - Large
+    * Write class for encryption. Class should take in connected socket and carry out the handshake. Message payload can be run through this class to encrypt/decrypt it.
 * Research - Priority 3
   * GUI Options - Small
+    * Complete looking into GUI options and have a decision made. Should also start working to understand the option we choose. 
   * File Transfer Options - Medium
+    * Begin looking into what can be used for file transfer. Can we support all file formats? Can we support any size? Can the payload be encrypted?
 ## [Feature Release 2: Basic GUI](https://github.com/cs-utulsa/Encrypted-Chat-Service/milestone/3)
 Estimated Effort: Large
 Estimated Stories with Priority:

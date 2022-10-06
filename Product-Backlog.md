@@ -81,4 +81,5 @@ Estimated Stories with Priority:
 * Research - Priority 3
   * File Transfer Encryption - Small
     * Finish gathering information on how a file can encrypted. Need a decision here on what will be used.
-  * Encrypted File Storage - Medium
+  * Encrypted Contact Book - Medium
+    * Need to find a way to have a contact book. This should store name, IP address and port. Stored in a file and encrypted. Key for this encryption should be only known by the user.

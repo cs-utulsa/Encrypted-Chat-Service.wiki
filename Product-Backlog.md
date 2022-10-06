@@ -41,17 +41,26 @@ Estimated Effort: Large
 Estimated Stories with Priority:
 * Documentation - Priority 1
   * Document Architecture - Medium
+    * Need to create the architecture to add a GUI onto our chat service. Will cover all parts that need to be coded and modify the Chat class. 
   * Create Sprint Document - Small
+    * Update sprint document will all information for this sprint.
 * Coding Stories - Priority 2
   * Encryption Testing - Large
+    * Test encryption fully. May include pen testing. Want to ensure messages are secure.
   * Modification of Chat to Include GUI - Large
+    * Create GUI in chat class. Should have full functionality. 
 * Research - Priority 3
   * File Transfer Options - Small
+    * Finish gathering options for file transfer. Need to pick a method and begin learning how to use it.
   * File Transfer Encryption - Medium
+    * Find a way to encrypt file. Can it be done the same way as the messages were?
 * Testing - Priority 4
   * Windows Testing
+    * Ensure application can run on low and high power machines.
   * Linux Testing (Wine)
+    * Test wine compatibility. Does this work? Does anything need to be done for this to work?
   * Mac Testing (x86)
+    * Can this application run on Mac? x86 or M1?
 ## Feature Release 3: File Transfer
 Estimated Effort: Large
 Estimated Stories with Priority:

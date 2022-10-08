@@ -16,4 +16,6 @@ When called by either the server class, it should pick a random integer which is
   
 Now we have our function. It should be g^x mod p. Next, the server and client ends should both select a private number. This should be an int which will fill in for x in our function. The class called by the server should fill it's randomly generated x in the function and send the client the result. The client end then does the same. 
   
-Next, the server side takes the result from the client and fills it in for g in the equation. 
+Next, the server side takes the result from the client and fills it in for g in the equation. This number is our shared secret. The client side does the same for their end. Finally, we have our shared secret number. Please see this [video](https://drive.google.com/file/d/1SDwjdjeUFsphBmNhb0eDddxqM36aBbl3/view?usp=sharing) for a more visual explanation. 
+### Generating the Key. 
+In order to ensure the security of our messages, we will use our shared secret number to generate a private and public key on both ends. In ECC in python, the method for generating a public/private key takes several parameters. For our private key, we can use a generator. However, it must be in the range between 1 and -1. So, we need to take our shared secret number and divide it by 100. This will be done on repeat until the number is <1. 

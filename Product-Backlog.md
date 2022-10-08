@@ -71,7 +71,7 @@ Estimated Stories with Priority:
     * Update sprint document will all information for this sprint.
 * Coding Stories - Priority 2
   * GUI Testing - Medium
-    * Ensure GUI has full functionality. Can handle invalid inputs, errors and is easy to use.
+    * Ensure GUI has full functionality along side keeping it user friendly. Can handle invalid inputs, errors and is easy to use.
   * File Encoder/Decoder - Medium
     * Class to encode/decode files before sending. Used to go from a file object to something that can be sent as a message payload.
   * File Receiver - Medium

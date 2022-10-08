@@ -13,3 +13,7 @@ Next, the client and server classes. These classes will both be modified the sam
 The job of this class is to establish the handshake after a socket has connected. It will be called by the server or client class whenever they establish a connection. This classes constructor should the curve being used. If this value is default, it should go to 'NIST P-256'. 
 ### Carrying Out the Handshake
 When called by either the server class, it should pick a random integer which is a prime number. This prime number should be up to 32 bits long, but at least 16 bits. It should then find the primitive root of our number. The root will be our generator. It should then transmit these two numbers to the connected client. Once the handshake class called by client receives these numbers, it should store them. 
+  
+Now we have our function. It should be g^x mod p. Next, the server and client ends should both select a private number. This should be an int which will fill in for x in our function. The class called by the server should fill it's randomly generated x in the function and send the client the result. The client end then does the same. 
+  
+Next, the server side takes the result from the client and fills it in for g in the equation. 

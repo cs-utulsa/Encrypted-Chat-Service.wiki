@@ -43,3 +43,5 @@ class handshake:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return key  
   
 ## Encrypt Class
+This class should be called by chat to encrypt a payload before sending it or decrypt upon receiving it. The constructor should take the ECC as an argument. It should have a method that takes in the message string and returns it encrypted. The other method should take a encrypted method and return it decrypted. 
+  

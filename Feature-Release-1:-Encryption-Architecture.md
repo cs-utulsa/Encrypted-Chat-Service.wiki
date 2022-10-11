@@ -30,7 +30,7 @@ class handshake:
 &nbsp;&nbsp;gen = None  
 &nbsp;&nbsp;prime = None  
 &nbsp;&nbsp;x = None  
-&nbsp;&nbsp;&nbsp;&nbsp;#Constructor. Takes curve strong as argument.  
+&nbsp;&nbsp;&nbsp;&nbsp;#Constructor. Takes curve string as argument.  
 &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, curve):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if curve != 'default':  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;encryptCurve = curve  
@@ -43,5 +43,20 @@ class handshake:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return key  
   
 ## Encrypt Class
-This class should be called by chat to encrypt a payload before sending it or decrypt upon receiving it. The constructor should take the ECC as an argument. It should have a method that takes in the message string and returns it encrypted. The other method should take a encrypted method and return it decrypted. 
+This class should be called by chat to encrypt a payload before sending it or decrypt upon receiving it. The constructor should take the ECC key as an argument. It should have a method that takes in the message payload and returns it encrypted. The other method should take a encrypted payload and return it decrypted. These are called by the chat class when sending or receiving messages. 
   
+### Fields, Constructors and Methods
+class encrypt:  
+&nbsp;&nbsp;key = None  
+&nbsp;&nbsp;&nbsp;&nbsp;#Constructor. Takes ECC key.  
+&nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, ekey):  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;key = ekey  
+&nbsp;&nbsp;&nbsp;&nbsp;#encrypt method. Takes a string message payload and encrypts it using the key provided. Then, returns the payload  
+&nbsp;&nbsp;&nbsp;&nbsp;def encrypt(self, payload):  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD  
+&nbsp;&nbsp;&nbsp;&nbsp;#decrypt method. Takes a string message payload and decrypts it using the key provided. Then, returns the payload  
+&nbsp;&nbsp;&nbsp;&nbsp;def decrypt(self, payload):  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD  
+&nbsp;&nbsp;&nbsp;&nbsp;#getkey, returns key.  
+&nbsp;&nbsp;&nbsp;&nbsp;def getKey(self):  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return key  

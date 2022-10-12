@@ -2,7 +2,6 @@
 * [Goals and Roadmap](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Goals-and-Roadmap)
 * [Branding](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Branding)
 * [Feature Release 1: Encryption Architecture](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Feature-Release-1:-Encryption-Architecture)
-* [Goals and Roadmap](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Goals-and-Roadmap)
 * [Personas](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Personas)
 * [Minimum Viable Product Architecture](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Minimum-Viable-Product-Architecture)
 * [Product Backlog](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Product-Backlog)

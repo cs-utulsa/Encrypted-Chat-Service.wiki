@@ -13,3 +13,5 @@ Stories (Priority/Effort/Assignee):
 * Research GUI - P10 - M - Dawson & Sian
 * Create Sprint 1 Document - P11 - M - Kate & Conner
 * MVP Sign Off - P12 - S - All
+### Burndown
+![image](https://user-images.githubusercontent.com/56270807/195470374-5a769407-c070-4230-8e8a-cc210505a6a6.png)

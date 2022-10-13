@@ -34,67 +34,32 @@ Below is our full product backlog broken up into three main user stories and thr
 | File Transfer Options  | Research  | Low  | Medium  | A File Transfer architecture that can support all file formats, sizes, and payload encryption.  |
 
 ## [Feature Release 2: Basic GUI](https://github.com/cs-utulsa/Encrypted-Chat-Service/milestone/3)
-
-* Documentation - Priority 1
-  * Document Architecture - Medium
-    * Need to create the architecture to add a GUI onto our chat service. Will cover all parts that need to be coded and modify the Chat class. 
-  * Create Sprint Document - Small
-    * Update sprint document will all information for this sprint.
-* Coding Stories - Priority 2
-  * Encryption Testing - Large
-    * Test encryption fully. May include pen testing. Want to ensure messages are secure.
-  * Modification of Chat to Include GUI - Large
-    * Create GUI in chat class. Should have full functionality. 
-* Research - Priority 3
-  * File Transfer Options - Small
-    * Finish gathering options for file transfer. Need to pick a method and begin learning how to use it.
-  * File Transfer Encryption - Medium
-    * Find a way to encrypt file. Can it be done the same way as the messages were?
-* Testing - Priority 4
-  * Windows Testing
-    * Ensure application can run on low and high power machines.
-  * Linux Testing (Wine)
-    * Test wine compatibility. Does this work? Does anything need to be done for this to work?
-  * Mac Testing (x86)
-    * Can this application run on Mac? x86 or M1?
-## Feature Release 3: File Transfer
-Estimated Effort: Large
-Estimated Stories with Priority:
+**User Story:** As a user, I want to be able to easily send secure messages in a direct method that does not involve cloud storage. <br /> 
+**Estimated Total Effort:** Large<br />
+**Completion Status:** Queued<br />
 
 | Task  | Category | Priority | Effort | Acceptance Criteria |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-* Documentation - Priority 1
-  * Document Architecture - Medium
-    * Need to create the architecture to add a GUI onto our chat service. Will cover all parts that need to be coded and modify the Chat class. 
-  * Create Sprint Document - Small
-    * Update sprint document will all information for this sprint.
-* Coding Stories - Priority 2
-  * GUI Testing - Medium
-    * Ensure GUI has full functionality along side keeping it user friendly. Can handle invalid inputs, errors and is easy to use.
-  * File Encoder/Decoder - Medium
-    * Class to encode/decode files before sending. Used to go from a file object to something that can be sent as a message payload.
-  * File Receiver - Medium
-    * Class to receive a file.
-  * File Sender - Medium
-    * Class used to send a file.
-* Research - Priority 3
-  * File Transfer Encryption - Small
-    * Finish gathering information on how a file can encrypted. Need a decision here on what will be used.
-  * Encrypted Contact Book - Medium
-    * Need to find a way to have a contact book. This should store name, IP address and port. Stored in a file and encrypted. Key for this encryption should be only known by the user.
+| Document Architecture  | Documentation  | High  | Medium  | A written architecture that outlines the implementation of a GUI to the chat service.  |
+| Encryption testing  | QA  | High  | Large  | The encryption implementation is secure and can withstand basic attacks.  |
+| Modification of Chat to include GUI  | Coding  | Medium  | Large  | The GUI is implemented and operational with the chat service.   |
+| File Transfer Options  | Research  | Medium  | Small  | A solidified understanding of the chosen file transfer implementation method.  |
+| File Transfer Encryption  | Research  | Low  | Medium  | A file transfer encryption scheme that can be implemented with the existing application and file transfer method.  |
+| Windows Testing  | OS Testing  | Medium  | Small  | The application is compatible with Windows operating systems.   |
+| Linux Testing  | OS Testing  | Low  | Medium  | The application is compatible with Linux operating systems.  |
+| Mac Testing  | OS Testing  | Low  | Medium  | The application is compatible with the Mac operating system.  |
+
+## Feature Release 3: File Transfer
+**User Story:** As a user, I want to be able to easily send secure files in a direct method that does not involve cloud storage. <br /> 
+**Estimated Total Effort:** Large<br />
+**Completion Status:** Queued<br />
+
+| Task  | Category | Priority | Effort | Acceptance Criteria |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Document Architecture  | Documentation  | High  | Medium  | A written architecture that outlines the implementation of file transfers to the application. |
+| GUI testing  | QA  | Medium  | Medium  | The GUI is fully functional and user-friendly. It can handle invalid inputs and errors.  |
+| File Encoder/ Decoder  | Coding  | Low  | Medium  | The file encoder/decoder class can properly encode and decode files.   |
+| File Receiver  | Coding  | High  | Medium  | The file receiver class can receive and decode a file using the decoder.  |
+| File Sender  | Coding  | High  | Medium  | The file sender class can encode and send a file using the encoder.  |
+| Encrypted File Storage  | Research  | Medium  | Medium  | A method that is compatible with current application implementations and can store a name, IP address, and port in an encrypted file.   |
+

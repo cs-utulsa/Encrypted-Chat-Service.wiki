@@ -12,10 +12,82 @@ This includes the following tasks:
 * MVP sign-off
 
 ### Backlog
-The user story and tasks we worked on for this sprint is focused on building a basic terminal-based chat application. In this sprint, we were able to complete all our goals. <br />
+The user story and tasks we worked on for this sprint are focused on building a basic terminal-based chat application. In this sprint, we were able to complete all our goals. <br />
 **User story:** “As a user, I want to be able to send messages in a direct method that does not involve cloud storage.” <br />
 
+| Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
+| ------------- | ------------- | ------------- |
+| Large | Large  | 32 hours  |
+
+### Completed Tasks:
+- **Document Architecture:** A written architecture that details the foundational chat service functionality.
+- **Personas:** Written user stories for users with backgrounds ranging from technical to non-technical.
+- **Branding:** Branding that is clearly recognizable and easy to use in templates for reports, presentations, and future GUI implementations.
+- **Chat class:** A functional chat class that supports unencrypted messages being sent over TCP.
+- **Server class:** A functional server class that supports unencrypted messages being sent over TCP.
+- **Client class:** A functional client class that supports unencrypted messages being sent over TCP.
+- **Encryption Options research:** An encryption architecture that can be implemented with the existing chat application.
+- **GUI options research:** A GUI design language that will integrate well with the existing chat application.
+
+### Efforts and Priorities
+Our main priorities for this sprint were to establish a stable foundation and framework to expand in future sprints. With this in mind, we prioritized research, branding, and creating a basic working chat.
+The research we did in this phase significantly contributes to the future security and functionality of Encrypted Chat. Our research consisted of interviewing Professors that specialize in encryption and networking and could give us valuable information regarding how to continue with our chat framework. Additionally, we conducted research on how we could implement a UI that would interface with the python-based program in a clean and simple manner. 
+Branding was also a priority during this sprint. We wanted to finalize what the Encrypted Chat branding colors, fonts, and logo would be for the sake of future documents, reports, and presentations. From this, we were also able to create report and presentation templates that will make future content creation more streamlined. Consistency and cohesion are key when creating a brand, which was our main reason for making this a priority.
+Lastly, we wanted to create a basic application that could serve as a foundation for the fully implemented encrypted chat. Our developers began working on the three foundational classes for the application: Server, Chat, and Client.       
+
+### Team Assignments
+- Product Owner: Conner Tucker
+- Project Manager: Kate Sharp
+- Developer: Dawson Jones
+- Developer: Joel Roth
+- Developer: Eliga Franks
+- Developer: Declan Oberzan
+- Developer: Sian Tuang 
+
+#### Create Product Architecture
+_Conner Tucker | Total Time: 5 hrs_ <br />
+Created the Architecture for basic functionality. Included a DFD and description of 3 classes. Covers basic chat functionality only, other features will be added later.
+
+#### Create Personas
+_Conner Tucker | Kate Sharp | Total Time: 1 hr_ <br />
+We created 3 personas. The first covers a non-technical user in a corporate environment. Second, we have a very technical user working in cyber security. Finally, we had a customer who has some technical experience. We used these personas to further solidify our project goals and vision.
+
+#### Coding Chat Class
+_Eliga Franks | Declan Oberzan | Dawson Jones | Total Time: 5 hrs_ <br />
+Created the program entry point, argument parsing, and messaging protocol. The chat class decides which mode the application is in and implements multithreading to handle external user input and sending/receiving messages simultaneously.
+
+#### Create Server Class
+_Joel Roth | Total Time: 3 hrs_ <br />
+I wrote the server class for our application along with a small test script for basic server debugging. The server class, named ChatServer, listens for a connection on a given port, and establishes the connection upon attempt to connect from another host. If no connection is made in a desired timeframe, the server will time out.
+
+#### Coding Client Class
+_Sian Tuang | Total Time: Around 3 hrs_ <br />
+I wrote the Client class that will attempt to connect with the server. The client class should receive the IP and port numbers to connect to with the help of getters and setters. The Connect method will try to connect with the server five times before it declares failure.
+
+#### Create Product/Feature Backlog
+_Conner Tucker | Kate Sharp | Total Time: 3 hrs_ <br />
+Conner and Kate worked together to develop the Product and Feature backlog. Conner did much of the feature layout and planning while Kate worked on editing and revisions.
+
+#### Create Branding and Report
+_Kate Sharp | Total Time: 8 hrs_ <br />
+I worked on creating the branding for the application. This involved designing the logo, choosing the color palette, and creating PowerPoint and report templates. I also worked primarily on creating this document and writing/organizing documentation.
+
+#### Research Encryption Methods
+_Conner Tucker | Kate Sharp | Declan Oberzan | Total Time: 2 hrs_ <br />
+We worked on finding an encryption method we could use in the next stage of application development. Declan researched and proposed a method implementing an asymmetric handshake/key exchange with the public key algorithm ED25519 Elliptic-curve Digital Signature Algorithm. This method then would use symmetric data encryption with AES-CBC for the message payload with HMAC-SHA256 as the message integrity verification. Conner and Kate interviewed Professor Papa and Professor Pei (respectively) regarding their thoughts on this implementation. The consensus was to move forward with the proposed methods.
+
+#### Research GUI Implementations
+_Dawson Jones | Sian Tuang | Total Time: 1 hr_ <br />
+We researched different options for the Graphical User Interface, focusing on well-documented Python modules that are commonly used in the industry. We created a pros and cons list for three different options: Tkinter, PyGUI, and Kivy. We believe that all three of these options could integrate seamlessly with our backend classes and would be a viable option for constructing the GUI.
+
+#### Floater
+_Eliga Franks | Total time: 1 hr_ <br />
+I nomadically bounced around the project helping with whatever anyone needed any assistance with. Provided an outside knowledge of the client class and reviewed other materials.
 
 
 ### Burndown
 ![image](https://user-images.githubusercontent.com/56270807/195470374-5a769407-c070-4230-8e8a-cc210505a6a6.png)
+
+# Sprint 2
+
+# Sprint 3

@@ -89,5 +89,16 @@ I nomadically bounced around the project helping with whatever anyone needed any
 ![image](https://user-images.githubusercontent.com/56270807/195470374-5a769407-c070-4230-8e8a-cc210505a6a6.png)
 
 # Sprint 2
+Our sprint goals consist of testing our existing code, adding encryption functionality, creating the framework and mockups for the GUI, and researching support for file transfers.
+
+This includes the following tasks:
+* modification of existing classes
+* Creating the handshake and encryption classes
+* GUI mockups/framework
+* Testing functionality in the chat, client, and server classes
+* documenting the architecture for the encryption
+* researching the file transfer options
+* plans for the kickstarter video
+
 
 # Sprint 3

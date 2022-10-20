@@ -62,10 +62,10 @@ class encrypt:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;key = ekey  
 &nbsp;&nbsp;&nbsp;&nbsp;#encrypt method. Takes a string message payload and encrypts it using the key provided. Then, returns the payload  
 &nbsp;&nbsp;&nbsp;&nbsp;def encrypt(self, payload):  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD    
 &nbsp;&nbsp;&nbsp;&nbsp;#decrypt method. Takes a string message payload and decrypts it using the key provided. Then, returns the payload  
 &nbsp;&nbsp;&nbsp;&nbsp;def decrypt(self, payload):  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD  
-&nbsp;&nbsp;&nbsp;&nbsp;#getkey, returns key.  
-&nbsp;&nbsp;&nbsp;&nbsp;def getKey(self):  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD     
+&nbsp;&nbsp;&nbsp;&nbsp;#getkey, returns key.    
+&nbsp;&nbsp;&nbsp;&nbsp;def getKey(self):    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return key  

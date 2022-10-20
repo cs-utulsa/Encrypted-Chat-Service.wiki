@@ -1,4 +1,3 @@
-# _**Work in progress**_
 This document covers the architecture for adding encryption. We will be using Elliptic Curve Cryptography for this. In order for all classes below to work, modifications will need to be made to all existing classes.   
   
 Please see more information about ECC in python [here.](https://pycryptodome.readthedocs.io/en/latest/src/public_key/ecc.html) 
@@ -10,7 +9,7 @@ The chat class will need to be modified to encrypt all messages before they are 
   
 Next, the client and server classes. These classes will both be modified the same way. When the chat class calls on them to attempt a connection, it should take an additional argument. This should be a string to hold the encryption curve the user selected. Once a socket connects, they should call a method of the Handshake class. They also must store a ECC key object. this key can be gotten from the Handshake class, which deletes it after the server or client has gotten them. Once the chat class gets this key, they need to be deleted from the client and server classes. They should be stored as private/protected variables in each class. 
 ## Handshake Class
-The job of this class is to establish the handshake after a socket has connected. It will be called by the server or client class whenever they establish a connection. This classes constructor should the curve being used. If this value is default, it should go to 'NIST P-256'. Both ends should agree on using the same curve. If they do not use the same curve, the curve the server class is using will be taken. This value should be agreed on after the handshake. The payloads when agreeing on this value should ne encrypted using the value from the handshake.
+The job of this class is to establish the handshake after a socket has connected. It will be called by the server or client class whenever they establish a connection. This classes constructor should the curve being used. If this value is default, it should go to 'NIST P-256'. Both ends should agree on using the same curve. If they do not use the same curve, the curve the server class is using will be taken. This value should be agreed on after the handshake. The payloads when agreeing on this value should be encrypted using the value from the handshake.
 ### Carrying Out the Handshake
 When called by either the server class, it should pick a random integer which is a prime number. This prime number should be up to 32 bits long, but at least 16 bits. It should then find the primitive root of our number. The root will be our generator. It should then transmit these two numbers to the connected client. Once the handshake class called by client receives these numbers, it should store them. 
   
@@ -34,11 +33,21 @@ class handshake:
 &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, curve):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if curve != 'default':  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;encryptCurve = curve  
-&nbsp;&nbsp;&nbsp;&nbsp;#hadnshake method. Takes a socket which is connected and a boolean. True = sever calling,  
+&nbsp;&nbsp;&nbsp;&nbsp;#handshake method. Takes a socket which is connected and a boolean. True = sever calling,  
 &nbsp;&nbsp;&nbsp;&nbsp;#false = client calling. returns the socket after finishing the handshake.  
 &nbsp;&nbsp;&nbsp;&nbsp;def handshake(self, socket, boolean):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD  
-&nbsp;&nbsp;&nbsp;&nbsp;#getkey, returns key.  
+&nbsp;&nbsp;&nbsp;&nbsp;#curveAgree method. Takes a socket which is connected, the ecc curve passed in the constructor and the   
+&nbsp;&nbsp;&nbsp;&nbsp;#Boolean used to determine if this is the client or sever calling. Should use this to decide upon what curve to use,
+&nbsp;&nbsp;&nbsp;&nbsp;#see above logic on that. All messages to decide the curve must be encrypted using the shared secret. This could be
+&nbsp;&nbsp;&nbsp;&nbsp;#done with a smaller RSA key or something of that sort. Should return curve used.
+&nbsp;&nbsp;&nbsp;&nbsp;def curveAgree(self, socket, secret, curve):  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD
+&nbsp;&nbsp;&nbsp;&nbsp;#ecc method. Takes a socket which is connected, the ecc curve to be used and the secret int that was generated in handshake.   
+&nbsp;&nbsp;&nbsp;&nbsp;#Should use this to create the ECC key and return it once it is done. Only called by the handshake method.
+&nbsp;&nbsp;&nbsp;&nbsp;def ecc(self, socket, secret, curve):  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;#TBD
+&nbsp;&nbsp;&nbsp;&nbsp;#getkey, returns key. Should delete the key once it has been passed. 
 &nbsp;&nbsp;&nbsp;&nbsp;def getKey(self):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return key  
   

@@ -15,21 +15,21 @@ When called by either the server class, it should pick a random integer which is
   
 Now we have our function. It should be g^x mod p. Next, the server and client ends should both select a private number. This should be an int which will fill in for x in our function. The class called by the server should fill it's randomly generated x in the function and send the client the result. The client end then does the same. 
   
-Next, the server side takes the result from the client and fills it in for g in the equation. The result of this equation is our shared secret. The client side does the same for their end. Finally, we have our shared secret number. Please see this [video](https://drive.google.com/file/d/1SDwjdjeUFsphBmNhb0eDddxqM36aBbl3/view?usp=sharing) for a more visual explanation. 
+Next, the server-side takes the result from the client and fills it in for g in the equation. The result of this equation is our shared secret. The client-side does the same for their end. Finally, we have our shared secret number. Please see this [video](https://drive.google.com/file/d/1SDwjdjeUFsphBmNhb0eDddxqM36aBbl3/view?usp=sharing) for a more visual explanation. 
 ### Generating the Key. 
 In order to ensure the security of our messages, we will use our shared secret number to generate a private and public key on both ends. In ECC in python, the method generate, which is for generating a public/private key, takes several parameters. In our case, we want to use our secret number from before as the generator. The result of this being done is both ends of the handshake will have the same key. 
   
 Now that both ends have the same key, the class returns the socket. When the client/server gets the key from the class, it should then be deleted. After this, the handshake object should also be stopped.
 
-### Fields, Constructors and Methods
-  
+### Fields, Constructors, and Methods
+```  
 class handshake:  
-&nbsp;&nbsp;key = None  
-&nbsp;&nbsp;encryptCurve = 'NIST P-256'  
-&nbsp;&nbsp;gen = None  
-&nbsp;&nbsp;prime = None  
-&nbsp;&nbsp;x = None  
-&nbsp;&nbsp;&nbsp;&nbsp;#Constructor. Takes curve string as argument.  
+   key = None  
+   encryptCurve = 'NIST P-256'  
+   gen = None  
+   prime = None  
+   x = None  
+      #Constructor. Takes curve string as argument.  
 &nbsp;&nbsp;&nbsp;&nbsp;def __init__(self, curve):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if curve != 'default':  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;encryptCurve = curve  
@@ -50,7 +50,7 @@ class handshake:
 &nbsp;&nbsp;&nbsp;&nbsp;#getkey, returns key. Should delete the key once it has been passed. 
 &nbsp;&nbsp;&nbsp;&nbsp;def getKey(self):  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return key  
-  
+ ``` 
 ## Encrypt Class
 This class should be called by chat to encrypt a payload before sending it or decrypt upon receiving it. The constructor should take the ECC key as an argument. It should have a method that takes in the message payload and returns it encrypted. The other method should take a encrypted payload and return it decrypted. These are called by the chat class when sending or receiving messages. 
   

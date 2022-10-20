@@ -55,6 +55,7 @@ class handshake:
 This class should be called by chat to encrypt a payload before sending it or decrypt upon receiving it. The constructor should take the ECC key as an argument. It should have a method that takes in the message payload and returns it encrypted. The other method should take a encrypted payload and return it decrypted. These are called by the chat class when sending or receiving messages. 
   
 ### Fields, Constructors and Methods
+```
 class encrypt:  
 &nbsp;&nbsp;key = None  
 &nbsp;&nbsp;&nbsp;&nbsp;#Constructor. Takes ECC key.  
@@ -69,3 +70,4 @@ class encrypt:
 &nbsp;&nbsp;&nbsp;&nbsp;#getkey, returns key.    
 &nbsp;&nbsp;&nbsp;&nbsp;def getKey(self):    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return key  
+```

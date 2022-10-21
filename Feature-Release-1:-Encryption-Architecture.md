@@ -3,6 +3,8 @@ This document covers the architecture for adding encryption. We will be using El
 Please see more information about ECC in python [here.](https://pycryptodome.readthedocs.io/en/latest/src/public_key/ecc.html) 
 
 ## Data Flow Diagram
+![Feature Release 1_ Handshake DFD (1)](https://user-images.githubusercontent.com/56270807/197268849-b5b5fc7d-d430-461e-96e5-f599a7327a4a.png)
+![Feature Release 1_ Encrypt DFD](https://user-images.githubusercontent.com/56270807/197268856-2b55f29e-f88c-43c6-a924-bf95441c235f.png)
   
 ## Modification of Existing Classes
 The chat class will need to be modified to encrypt all messages before they are sent and decrypt all messages as they are received. This will involve calling a method from the encrypt class detailed below. After the server or client classes establish a connection, the chat class must get these values from those classes. This class should also ask the user before the connection is made what ECC curve they would like to use. Should note to the user they can input default to use the default curve. When this value comes it, it must be checked against the table of acceptable values, found in the link above. It should also have a ECC key object as a field.   

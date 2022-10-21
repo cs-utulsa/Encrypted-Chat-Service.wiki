@@ -1,6 +1,7 @@
 ## Table of Contents
 * [Goals and Roadmap](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Goals-and-Roadmap)
 * [Branding](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Branding)
+* [Documents](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Documents)
 * [Feature Release 1: Encryption Architecture](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Feature-Release-1:-Encryption-Architecture)
 * [Personas](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Personas)
 * [Minimum Viable Product Architecture](https://github.com/cs-utulsa/Encrypted-Chat-Service/wiki/Minimum-Viable-Product-Architecture)

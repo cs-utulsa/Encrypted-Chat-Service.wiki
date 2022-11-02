@@ -20,7 +20,7 @@ Below is our full product backlog broken up into three main user stories and thr
 ## [Feature Release 1: Encryption](https://github.com/cs-utulsa/Encrypted-Chat-Service/milestone/2)
 **User Story:** As a user, I want to be able to send secure messages that do not involve cloud storage. <br /> 
 **Estimated Total Effort:** Medium<br />
-**Completion Status:** Queued<br />
+**Completion Status:** Completed<br />
 
 
 | Task  | Category | Priority | Effort | User Story | Acceptance Criteria |

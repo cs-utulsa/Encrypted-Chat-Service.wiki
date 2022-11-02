@@ -6,16 +6,16 @@ Below is our full product backlog broken up into three main user stories and thr
 **Completion Status:** Completed<br />
 
 
-| Task  | Category | Priority | Effort | Acceptance Criteria |
+| Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Document Architecture  | Documentation | High | Medium  | A written architecture that details the foundational chat service functionality  |
-| Personas  | Documentation  | Low  | Small  | Written user stories for users with backgrounds ranging from technical to non-technical.  |
-| Branding  | Documentation  | Medium  | Medium  | Branding that is clearly recognizable and easy to use in templates for reports, presentations, and future GUI implementations.  |
-| Chat  | Coding | High | Large | A functional chat class that supports unencrypted messages being sent over TCP.  |
-| Server  | Coding | High  | Small  | A functional server class that supports unencrypted messages being sent over TCP.  |
-| Client  | Codint  | High  | Small  | A functional client class that supports unencrypted messages being sent over TCP.  |
-| Encryption Options | Research  | Medium  | Medium  | An encryption architecture that can be implemented with the existing chat application.  |
-| GUI Options  | Research  | Low  | Medium  | A GUI design language that will integrate well with the existing chat application  |
+| Document Architecture  | Documentation | High | Medium  | As a developer I want clear documentation for the chat application functionality | A written architecture that details the foundational chat service functionality  |
+| Personas  | Documentation  | Low  | Small  | - |Written user stories for users with backgrounds ranging from technical to non-technical.  |
+| Branding  | Documentation  | Medium  | Medium  | As a marketer, I want clear and consistent branding that's easily recognizable |Branding that is clearly recognizable and easy to use in templates for reports, presentations, and future GUI implementations.  |
+| Chat  | Coding | High | Large | As a user I want a functional chat that can send messages | A functional chat class that supports unencrypted messages being sent over TCP.  |
+| Server  | Coding | High  | Small | As a user I want a functional chat that can send messages | A functional server class that supports unencrypted messages being sent over TCP.  |
+| Client  | Codint  | High  | Small | As a user I want a functional chat that can send messages | A functional client class that supports unencrypted messages being sent over TCP.  |
+| Encryption Options | Research  | Medium  | Medium  | As a developer I want an encryption method that is compatible with python and secure |An encryption architecture that can be implemented with the existing chat application.  |
+| GUI Options  | Research  | Low  | Medium | As a developer, I want a GUI design language that is compatible with python and easy to use | A GUI design language that will integrate well with the existing chat application  |
 
 ## [Feature Release 1: Encryption](https://github.com/cs-utulsa/Encrypted-Chat-Service/milestone/2)
 **User Story:** As a user, I want to be able to send secure messages that do not involve cloud storage. <br /> 

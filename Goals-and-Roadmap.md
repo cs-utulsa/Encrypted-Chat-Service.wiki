@@ -12,6 +12,7 @@ In a corporate environment, this service could be used for sending sensitive fil
 
   
 ### Hardware and Software Support
+Program Language: Python
 Platforms: Microsoft Windows 10 or newer.
 Hardware: x86 Based CPU with at least 4 cores.
 Languages: English

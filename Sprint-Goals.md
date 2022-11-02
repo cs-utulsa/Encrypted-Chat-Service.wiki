@@ -100,5 +100,71 @@ This includes the following tasks:
 * researching the file transfer options
 * plans for the kickstarter video
 
+### Backlog
+The tasks we worked on for this sprint focused on implementing the encryption method and a basic GUI.
+ 
+| Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
+| ------------- | ------------- | ------------- |
+| Medium | ADD HERE  | ADD HERE  |
+
+### Completed Tasks:
+
+| Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Document Architecture  | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality | A written architecture that details the addition of encryption to the chat service.  |
+| Chat Testing  | QA  | Medium  | Small | As a developer, I want a chat class that won't allow bad inputs and can handle connection issues | A fully functional chat class that can handle situations such as invalid inputs, connection drops, and more.   |
+| Server Testing  | QA  | Medium  | Small | As a developer, I want a server that can gracefully handle invalid inputs  | A fully functional server class that can handle invalid inputs and still behave as expected.  |
+| Client Testing  | QA  | Medium  | Small | As a developer, I want a client that can handle invalid input and other errors | A fully functional chat class that can handle invalid inputs, failed connections, and other unexpected behavior.  |
+| Encryption Class  | Coding  | High  | Large | As a user, I want the app to send encrypted messages securely | An encryption class that can take in a connected socket and carries out a handshake. It can encrypt/decrypt a message payload.  |
+| GUI Options  | Research  | Medium  | Small | As a developer, I want a GUI design language that is compatible with python and easy to use | A GUI design language that will integrate well with the existing chat application.  |
+| File Transfer Options  | Research  | Low  | Medium | As a developer, I want a file transfer architecture that is compatible with python and easy to implement | A File Transfer architecture that can support all file formats, sizes, and payload encryption.  |
+
+### Efforts and Priorities
+
+### Team Assignments
+- Product Owner: Conner Tucker
+- Project Manager: Kate Sharp
+- Developer: Dawson Jones
+- Developer: Joel Roth
+- Developer: Eliga Franks
+- Developer: Declan Oberzan
+- Developer: Sian Tuang 
+
+#### Create Product Architecture
+_Conner Tucker | Total Time: # hrs_ <br />
+Created the Architecture for basic functionality. Included a DFD and description of 3 classes. It adds the chat encryption feature.
+
+#### Chat Testing
+_Eliga Franks | Sian Tuang | Total Time: # hr_ <br />
+Description
+
+#### Server Testing
+_Eliga Franks | Total Time: # hrs_ <br />
+Description
+
+#### Client Testing
+_Joel Roth | Total Time: # hrs_ <br />
+Description
+
+#### Encryption Class
+_Declan Oberzan | Total Time: # hrs_ <br />
+Description
+
+#### GUI Options/Implementation
+_Dawson Jones | Total Time: # hrs_ <br />
+Description
+
+#### File Transfer Research
+_Eliga Franks | Total Time: # hrs_ <br />
+Description
+
+#### Branding/Mockups
+_Kate Sharp | Total Time: # hrs_ <br />
+Description
+
+#### Documentation
+_Kate Sharp | Total Time: # hr_ <br />
+Description
+
 
 # Sprint 3

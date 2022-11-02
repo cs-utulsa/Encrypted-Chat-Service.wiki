@@ -7,7 +7,7 @@ Below is our full product backlog broken up into three main user stories and thr
 
 
 | Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Document Architecture  | Documentation | High | Medium  | As a developer I want clear documentation for the chat application functionality | A written architecture that details the foundational chat service functionality  |
 | Personas  | Documentation  | Low  | Small  | - |Written user stories for users with backgrounds ranging from technical to non-technical.  |
 | Branding  | Documentation  | Medium  | Medium  | As a marketer, I want clear and consistent branding that's easily recognizable |Branding that is clearly recognizable and easy to use in templates for reports, presentations, and future GUI implementations.  |
@@ -23,15 +23,15 @@ Below is our full product backlog broken up into three main user stories and thr
 **Completion Status:** Queued<br />
 
 
-| Task  | Category | Priority | Effort | Acceptance Criteria |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Document Architecture  | Documentation  | High  | Medium  | A written architecture that details the addition of encryption to the chat service.  |
-| Chat Testing  | QA  | Medium  | Small  | A fully functional chat class that can handle situations such as invalid inputs, connection drops, and more.   |
-| Server Testing  | QA  | Medium  | Small  | A fully functional server class that can handle invalid inputs and still behave as expected.  |
-| Client Testing  | QA  | Medium  | Small  | A fully functional chat class that can handle invalid inputs, failed connections, and other unexpected behavior.  |
-| Encryption Class  | Coding  | High  | Large  | An encryption class that can take in a connected socket and carries out a handshake. It can encrypt/decrypt a message payload.  |
-| GUI Options  | Research  | Medium  | Small  | A GUI design language that will integrate well with the existing chat application.  |
-| File Transfer Options  | Research  | Low  | Medium  | A File Transfer architecture that can support all file formats, sizes, and payload encryption.  |
+| Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Document Architecture  | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality | A written architecture that details the addition of encryption to the chat service.  |
+| Chat Testing  | QA  | Medium  | Small |  | A fully functional chat class that can handle situations such as invalid inputs, connection drops, and more.   |
+| Server Testing  | QA  | Medium  | Small | | A fully functional server class that can handle invalid inputs and still behave as expected.  |
+| Client Testing  | QA  | Medium  | Small | | A fully functional chat class that can handle invalid inputs, failed connections, and other unexpected behavior.  |
+| Encryption Class  | Coding  | High  | Large | | An encryption class that can take in a connected socket and carries out a handshake. It can encrypt/decrypt a message payload.  |
+| GUI Options  | Research  | Medium  | Small | | A GUI design language that will integrate well with the existing chat application.  |
+| File Transfer Options  | Research  | Low  | Medium | | A File Transfer architecture that can support all file formats, sizes, and payload encryption.  |
 
 ## [Feature Release 2: Basic GUI](https://github.com/cs-utulsa/Encrypted-Chat-Service/milestone/3)
 **User Story:** As a user, I want to be able to easily send secure messages in a direct method that does not involve cloud storage. <br /> 

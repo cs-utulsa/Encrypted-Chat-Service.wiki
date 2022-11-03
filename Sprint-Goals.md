@@ -171,11 +171,11 @@ _Sian Tuang | Total Time: # hrs_ <br />
 Description
 
 #### GUI Options/Implementation
-_Dawson Jones | Total Time: # hrs_ <br />
+_Dawson Jones | Total Time: 6 hrs_ <br />
 Description
 
 #### Encrypt Class
-_Dawson Jones | Total Time: # hrs_ <br />
+_Dawson Jones | Total Time: 1 hr_ <br />
 Description
 
 #### File Transfer Research

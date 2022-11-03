@@ -115,9 +115,11 @@ The tasks we worked on for this sprint focused on implementing the encryption me
 | Chat Testing  | QA  | Medium  | Small | As a developer, I want a chat class that won't allow bad inputs and can handle connection issues | A fully functional chat class that can handle situations such as invalid inputs, connection drops, and more.   |
 | Server Testing  | QA  | Medium  | Small | As a developer, I want a server that can gracefully handle invalid inputs  | A fully functional server class that can handle invalid inputs and still behave as expected.  |
 | Client Testing  | QA  | Medium  | Small | As a developer, I want a client that can handle invalid input and other errors | A fully functional chat class that can handle invalid inputs, failed connections, and other unexpected behavior.  |
-| Encryption Class  | Coding  | High  | Large | As a user, I want the app to send encrypted messages securely | An encryption class that can take in a connected socket and carries out a handshake. It can encrypt/decrypt a message payload.  |
+| Handshake Class  | Coding  | High  | Large | As a user, I want the app to send encrypted messages securely | An encryption class that can take in a connected socket and carries out a handshake.  |
 | GUI Options  | Research  | Medium  | Small | As a developer, I want a GUI design language that is compatible with python and easy to use | A GUI design language that will integrate well with the existing chat application.  |
 | File Transfer Options  | Research  | Low  | Medium | As a developer, I want a file transfer architecture that is compatible with python and easy to implement | A File Transfer architecture that can support all file formats, sizes, and payload encryption.  |
+| Message Encryption  | Coding  | High  | Small | As a user, I want the app to send encrypted messages securely | Added functionality on chat class. It can encrypt/decrypt a message payload.  |
+| Product Backlog and Project Creation  | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality for next sprint. | Includes starting architecture and issues for next sprint. Also create all needed projects in Github.  |
 
 ### Efforts and Priorities
 
@@ -174,7 +176,7 @@ Description
 _Dawson Jones | Total Time: 6 hrs_ <br />
 Description
 
-#### Encrypt Class
+#### Message Encryption
 _Dawson Jones | Total Time: 1 hr_ <br />
 Description
 
@@ -191,5 +193,7 @@ _Kate Sharp | Total Time: # hr_ <br />
 Description
 
 ### Burndown
+_Conner Tucker | Total Time: # 1hr_ <br />
+Created burndown chart for all sprint. Same formatting at last sprint. 
 
 # Sprint 3

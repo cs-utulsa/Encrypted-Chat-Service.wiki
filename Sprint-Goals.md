@@ -136,15 +136,15 @@ This sprint also focused on GUI implementation, researching file transfer method
 - Developer: Sian Tuang 
 
 #### Create Product Architecture
-_Conner Tucker | Total Time: # 8 hrs_ <br />
+_Conner Tucker | Total Time: 8 hrs_ <br />
 Created the Architecture for basic functionality. Included a DFD and description of 3 classes. It adds the chat encryption feature.
 
 #### Create Product Backlog
-_Conner Tucker | Total Time: # 6 hrs_ <br />
+_Conner Tucker | Total Time: 6 hrs_ <br />
 Began writing stories and architecture for the next sprint. Included planning and prep for the next sprint. 
 
 #### Create Github Projects and Setup
-_Conner Tucker | Total Time: # 2 hrs_ <br />
+_Conner Tucker | Total Time: 2 hrs_ <br />
 Created all needed GitHub projects for sprint 2 and 3 individually and all sprints combined. Included mapping issues, setting up views, and creating workflows.
 
 #### Chat Testing

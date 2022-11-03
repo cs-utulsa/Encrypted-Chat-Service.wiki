@@ -174,11 +174,11 @@ Description
 
 #### GUI Options/Implementation
 _Dawson Jones | Total Time: 6 hrs_ <br />
-Description
+Created the simplest version of our GUI and connected it with our backend classes.
 
 #### Message Encryption
 _Dawson Jones | Total Time: 1 hr_ <br />
-Description
+Created the encryption class. Then found another class that already does what we needed.
 
 #### File Transfer Research
 _Eliga Franks | Total Time: # hrs_ <br />

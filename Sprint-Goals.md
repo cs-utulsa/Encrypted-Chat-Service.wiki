@@ -193,6 +193,6 @@ _Kate Sharp | Total Time: # hr_ <br />
 Description
 
 ### Burndown
-![image](https://user-images.githubusercontent.com/56270807/199632127-8c9882e7-7039-4e81-87af-07401da16976.png)
+![image](https://user-images.githubusercontent.com/56270807/199635504-9d153a62-4f13-4b88-a8a2-ab16e5824486.png)
 
 # Sprint 3

@@ -131,8 +131,16 @@ The tasks we worked on for this sprint focused on implementing the encryption me
 - Developer: Sian Tuang 
 
 #### Create Product Architecture
-_Conner Tucker | Total Time: # hrs_ <br />
+_Conner Tucker | Total Time: # 8 hrs_ <br />
 Created the Architecture for basic functionality. Included a DFD and description of 3 classes. It adds the chat encryption feature.
+
+#### Create Product Backlog
+_Conner Tucker | Total Time: # 6 hrs_ <br />
+Began writing stories and architecture for next sprint. Included planning and prep for next sprint. 
+
+#### Create Github Projects and Setup
+_Conner Tucker | Total Time: # 2 hrs_ <br />
+Created all needed github projects for sprint 2, 3 and all sprint. Included mapping issues, setting up views and creating workflows.
 
 #### Chat Testing
 _Eliga Franks | Sian Tuang | Total Time: # hr_ <br />
@@ -146,11 +154,27 @@ Description
 _Joel Roth | Total Time: # hrs_ <br />
 Description
 
-#### Encryption Class
+#### Handshake Class Main Method
 _Declan Oberzan | Total Time: # hrs_ <br />
 Description
 
+#### Modification of Existing Classes to Support Encryption
+_Declan Oberzan | Total Time: # hrs_ <br />
+Description
+
+#### Handshake Class Framework
+_Kate Sharp | Total Time: # hrs_ <br />
+Description
+
+#### Handshake Class Key Generation Method
+_Sian Tuang | Total Time: # hrs_ <br />
+Description
+
 #### GUI Options/Implementation
+_Dawson Jones | Total Time: # hrs_ <br />
+Description
+
+#### Encrypt Class
 _Dawson Jones | Total Time: # hrs_ <br />
 Description
 

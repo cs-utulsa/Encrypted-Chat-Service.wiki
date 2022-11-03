@@ -193,7 +193,6 @@ _Kate Sharp | Total Time: # hr_ <br />
 Description
 
 ### Burndown
-_Conner Tucker | Total Time: # 1hr_ <br />
-Created burndown chart for all sprint. Same formatting at last sprint. 
+![image](https://user-images.githubusercontent.com/56270807/199632127-8c9882e7-7039-4e81-87af-07401da16976.png)
 
 # Sprint 3

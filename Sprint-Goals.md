@@ -105,7 +105,7 @@ The tasks we worked on for this sprint focused on implementing the encryption me
  
 | Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
 | ------------- | ------------- | ------------- |
-| Extra Large | ADD HERE  | ADD HERE  |
+| Extra Large | Extra Large  | 47.5 hrs  |
 
 ### Completed Tasks:
 
@@ -141,15 +141,15 @@ Created the Architecture for basic functionality. Included a DFD and description
 
 #### Create Product Backlog
 _Conner Tucker | Total Time: # 6 hrs_ <br />
-Began writing stories and architecture for next sprint. Included planning and prep for next sprint. 
+Began writing stories and architecture for the next sprint. Included planning and prep for the next sprint. 
 
 #### Create Github Projects and Setup
 _Conner Tucker | Total Time: # 2 hrs_ <br />
-Created all needed github projects for sprint 2, 3 and all sprint. Included mapping issues, setting up views and creating workflows.
+Created all needed GitHub projects for sprint 2 and 3 individually and all sprints combined. Included mapping issues, setting up views, and creating workflows.
 
 #### Chat Testing
-_Eliga Franks | Sian Tuang | Total Time: # hr_ <br />
-Description
+_Eliga Franks | Sian Tuang | Total Time: 5 hr_ <br />
+Test the functionality of the class. Focused too much on errors that should be taken care of by mapping between GUI and back end.
 
 #### Server Testing
 _Eliga Franks | Total Time: 3 hrs_ <br />
@@ -172,8 +172,8 @@ _Kate Sharp | Total Time: 1 hrs_ <br />
 I created the basic framework of the Handshake class including a functional getKey method that deletes the key. 
 
 #### Handshake Class Key Generation Method
-_Sian Tuang | Total Time: # hrs_ <br />
-Description
+_Sian Tuang | Total Time: 1 hrs_ <br />
+The method will generate keys with the given curve and secret(generator by python)
 
 #### GUI Options/Implementation
 _Dawson Jones | Total Time: 6 hrs_ <br />

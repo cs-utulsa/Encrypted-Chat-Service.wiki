@@ -16,6 +16,4 @@ When the file is send, the client needs to be able to properly receive it and de
 In the chat screen, the button for file transfer needs to be enabled and cause the program to call a method for file selection and to start reading in the file. We will then also need a chat item for a file. Discord can be seen as a good example for this. When a file is received, it should show in chat as a message, which the user can click on to download. 
 
 ## Classes Required
-First, a class called fInput should be created. This class should handle the process of reading in and reading out a file. 
-
-Second, a class called fEncrypt. This class should handle formatting and encrypting the file. 
+A class called fInput should be created. This class should handle the process of reading in and reading out a file. 

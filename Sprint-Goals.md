@@ -217,21 +217,20 @@ The tasks we worked on for this sprint focused on implementing the encryption me
  
 | Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
 | ------------- | ------------- | ------------- |
-| Extra Large | Extra Large  | 47.5 hrs  |
+| Extra Large | Extra Large  | TBD hrs  |
 
 ### Completed Tasks:
 
 | Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Document Architecture  | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality | A written architecture that details the addition of encryption to the chat service.  |
-| Chat Testing  | QA  | Medium  | Small | As a developer, I want a chat class that won't allow bad inputs and can handle connection issues | A fully functional chat class that can handle situations such as invalid inputs, connection drops, and more.   |
-| Server Testing  | QA  | Medium  | Small | As a developer, I want a server that can gracefully handle invalid inputs  | A fully functional server class that can handle invalid inputs and still behave as expected.  |
-| Client Testing  | QA  | Medium  | Small | As a developer, I want a client that can handle invalid input and other errors | A fully functional chat class that can handle invalid inputs, failed connections, and other unexpected behavior.  |
-| Handshake Class  | Coding  | High  | Large | As a user, I want the app to send encrypted messages securely | An encryption class that can take in a connected socket and carries out a handshake.  |
-| GUI Options  | Research  | Medium  | Small | As a developer, I want a GUI design language that is compatible with python and easy to use | A GUI design language that will integrate well with the existing chat application.  |
-| File Transfer Options  | Research  | Low  | Medium | As a developer, I want a file transfer architecture that is compatible with python and easy to implement | A File Transfer architecture that can support all file formats, sizes, and payload encryption.  |
-| Message Encryption  | Coding  | High  | Small | As a user, I want the app to send encrypted messages securely | Added functionality on chat class. It can encrypt/decrypt a message payload.  |
-| Product Backlog and Project Creation  | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality for the next sprint. | Includes starting architecture and issues for the next sprint. Also, create all needed projects in Github.  |
+| Document Architecture for File Transfer | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality | A written architecture that details the addition of file transfer to the chat service.  |
+| Encryption Testing  | QA  | Medium  | Small | As a developer, I want our encryption to be robust, properly encrypt and decrypt messages | Fully functional and reliable encryption method which secures messages.  |
+| Handshake Testing  | QA  | Medium  | Small | As a developer, I want a handshake process that is functional and reliable  | A fully functional handshake class that can establish connections consistently and properly handle encryption setup.  |
+| Chat Screen GUI  | Coding  | High  | Large | As a user, I want the app to have a clean and easy to use GUI | A fully functional GUI, with space for future functionality, that can display messages in a easy to use format.  |
+| Code Restructuring | Coding  | Medium  | Medium | As a developer, I want backend code that is easy to understand and build functionality based off | Fully commented and lightweight backend code which makes adding functionality easy.  |
+| Image Transfer  | Coding  | Medium  | High | As a developer, I want images to be able to be sent, with encryption, and displayed in the chat. | Images can be sent in a encrypted format efficiently and displayed properly.  |
+| Update Readme  | Documentation  | Medium  | Small | As a user, I want a readme included with the application that provides useful information | Readme should include information on how the application works and how to use it.  |
+| GUI Enhancement  | Coding  | High  | High | As a developer I want a clean UI which includes space for future functionality. | GUI should have a clear format, be easy to use, easy to add functionality to and be fully functional.  |
 
 ### Efforts and Priorities
 Our main priorities for this sprint were to continue development and testing for the existing classes and to implement the encryption method. With this in mind, we prioritized QA testing and encryption development. Our testing focused on finding connection errors and error handling for the client, server, and chat classes. Encryption development consisted of implementing our handshake and encryption method. <br />

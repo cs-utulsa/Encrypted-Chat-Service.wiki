@@ -284,8 +284,8 @@ _Kate Sharp | Total Time: TBD hrs_ <br />
 [TBD, needs input]
 
 #### GUI Working with Chat
-_Eliga Franks | Total Time: TBD hrs_ <br />
-[TBD, needs input]
+_Eliga Franks | Total Time: 1 hr_ <br />
+[Instructions were updated to detail how the user can use the application in both GUI and command line modes. This includes in detail on how to access each mode.]
 
 ### Burndown
 ![SeniorSoftwareBurndown4](https://user-images.githubusercontent.com/56270807/215558009-532ec6ce-31ba-49da-b510-0a987c270058.png)

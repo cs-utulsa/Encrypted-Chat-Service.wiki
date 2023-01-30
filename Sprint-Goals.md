@@ -231,11 +231,12 @@ The tasks we worked on for this sprint focused on implementing the encryption me
 | Image Transfer  | Coding  | Medium  | High | As a developer, I want images to be able to be sent, with encryption, and displayed in the chat. | Images can be sent in a encrypted format efficiently and displayed properly.  |
 | Update Readme  | Documentation  | Medium  | Small | As a user, I want a readme included with the application that provides useful information | Readme should include information on how the application works and how to use it.  |
 | GUI Enhancement  | Coding  | High  | High | As a developer I want a clean UI which includes space for future functionality. | GUI should have a clear format, be easy to use, easy to add functionality to and be fully functional.  |
+| Final Mockups  | Documentation  | High  | High | As a developer I want a clean mockups to base the GUI off. | Mockups should cover all main parts of GUI and give direction for what the GUI should look like.  |
+| GUI Working with Chat  | Coding  | High  | Low | As a developer I want to ensure that all functionality working in command line mode, also functions for GUI mode. | GUI mode should have all the same functionality that command line mode does.  |
 
 ### Efforts and Priorities
-Our main priorities for this sprint were to continue development and testing for the existing classes and to implement the encryption method. With this in mind, we prioritized QA testing and encryption development. Our testing focused on finding connection errors and error handling for the client, server, and chat classes. Encryption development consisted of implementing our handshake and encryption method. <br />
+Our main priorities for this sprint were to make improvements to our GUI. After the open house, the feedback we got pointed us towards needing a better user experience. We hope to achieve that in this sprint, along with improvements to our backend code and preparations for file transfer. In our GUI, we mainly wanted to get the chat screen in a better state. This would include a cleaner look, profile pictures and usernames. Along with this, we want to finish testing our work from last sprint and improve the readme that comes with our application <br />
 
-This sprint also focused on GUI implementation, researching file transfer methods for a future release, and finalizing our branding. For this sprint, we wanted to implement a basic GUI that could interface with our existing backend code. We kept the GUI simple for this sprint, but we have plans to expand upon it in future releases based on existing mockups. Research for this sprint consisted mostly of internet searching for file transfer methods that would work with Python and could be encrypted. Lastly, we finalized our product name to be Hermes and modified the existing branding to fit this name better. 
     
 ### Team Assignments
 - Product Owner: Conner Tucker
@@ -246,65 +247,45 @@ This sprint also focused on GUI implementation, researching file transfer method
 - Developer: Declan Oberzan
 - Developer: Sian Tuang 
 
-#### Create Product Architecture
-_Conner Tucker | Total Time: 8 hrs_ <br />
-Created the Architecture for basic functionality. Included a DFD and description of 3 classes. It adds the chat encryption feature.
-
-#### Create Product Backlog
+#### Create File Transfer Architecture
 _Conner Tucker | Total Time: 6 hrs_ <br />
-Began writing stories and architecture for the next sprint. Included planning and prep for the next sprint. 
+Created the Architecture for file transfer functionality. Included a full description and flow. DFD to be added before work begins.
 
-#### Create Github Projects and Setup
-_Conner Tucker | Total Time: 2 hrs_ <br />
-Created all needed GitHub projects for sprint 2 and 3 individually and all sprints combined. Included mapping issues, setting up views, and creating workflows.
+#### Encryption Testing
+_Sian Tuang | Total Time: TBD hr_ <br />
+[TBD, needs input]
 
-#### Chat Testing
-_Eliga Franks | Sian Tuang | Total Time: 5 hr_ <br />
-Test the functionality of the class. Focused too much on errors that should be taken care of by mapping between GUI and back end.
+#### Handshake Testing
+_Joel Roth | Total Time: TBD hrs_ <br />
+[TBD, needs input]
 
-#### Server Testing
-_Eliga Franks | Total Time: 3 hrs_ <br />
-I designed a class that mimics a client that connects to our server to test it. This includes sending values as a message and will confirm that the server actually receives it as well.
+#### Chat Screen GUI
+_Dawson Jones | Total Time: TBD hrs_ <br />
+[TBD, needs input]
 
-#### Client Testing
-_Joel Roth | Total Time: 1.5 hrs_ <br />
-Fully commented on client class functionality and added error handling with try/except blocks.
+#### Code Restructuring
+_Declan Oberzan | Total Time: TBD hrs_ <br />
+[TBD, needs input]
 
-#### Handshake Class Main Method
-_Declan Oberzan | Total Time: 5 hrs_ <br />
-Implemented the client-server handshake. The handshake transfers secret AES 16-byte keys for both the client and server.
+#### Image Transfer
+_Declan Oberzan | Total Time: TBD hrs_ <br />
+[TBD, needs input]
 
-#### Modification of Existing Classes to Support Encryption
-_Declan Oberzan | Total Time: 1 hrs_ <br />
-Encryption is integrated with both the chat.py and app.py classes for generic and control messages.
+#### Readme Update
+_Eliga Franks | Total Time: TBD hrs_ <br />
+[TBD, needs input]
 
-#### Handshake Class Framework
-_Kate Sharp | Total Time: 1 hrs_ <br />
-I created the basic framework of the Handshake class including a functional getKey method that deletes the key. 
+#### GUI Enhancements
+_Dawson Jones | Joel Roth | Total Time: TBD hrs_ <br />
+[TBD, needs input]
 
-#### Handshake Class Key Generation Method
-_Sian Tuang | Total Time: 1 hrs_ <br />
-The method will generate keys with the given curve and secret(generator by python)
+#### Final Mockups
+_Kate Sharp | Total Time: TBD hrs_ <br />
+[TBD, needs input]
 
-#### GUI Options/Implementation
-_Dawson Jones | Total Time: 6 hrs_ <br />
-Created the simplest version of our GUI and connected it with our backend classes.
-
-#### Message Encryption
-_Dawson Jones | Total Time: 1 hr_ <br />
-Created the encryption class. Then found another class that already does what we needed.
-
-#### File Transfer Research
-_Eliga Franks | Total Time: 1 hrs_ <br />
-I research the basic understanding of methods for reading in a file and recreating this in the other side. While being able to be simple and encrypted at the same time.
-
-#### Branding/Mockups
-_Kate Sharp | Total Time: 4 hrs_ <br />
-After the team decided on the name "Hermes" I slightly modified the branding to include a shoe with wings. I also spent time creating some mockups for the login page, loading screen, and chat page. 
-
-#### Documentation
-_Kate Sharp | Total Time: 2 hr_ <br />
-I updated the sprint documentation to include all new information from sprint 2 and added individual user stories to all backlog items. 
+#### GUI Working with Chat
+_Eliga Franks | Total Time: TBD hrs_ <br />
+[TBD, needs input]
 
 ### Burndown
-![image](https://user-images.githubusercontent.com/56270807/199635504-9d153a62-4f13-4b88-a8a2-ab16e5824486.png)
+![SeniorSoftwareBurndown4](https://user-images.githubusercontent.com/56270807/215558009-532ec6ce-31ba-49da-b510-0a987c270058.png)

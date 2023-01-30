@@ -273,7 +273,7 @@ _Declan Oberzan | Total Time: TBD hrs_ <br />
 
 #### Readme Update
 _Eliga Franks | Total Time: 1 hr_ <br />
-[Instructions were updated to detail how the user can use the application in both GUI and command line modes. This includes in detail on how to access each mode.]
+Instructions were updated to detail how the user can use the application in both GUI and command line modes. This includes in detail on how to access each mode.
 
 #### GUI Enhancements
 _Dawson Jones | Joel Roth | Total Time: 6 hrs_ <br />
@@ -284,8 +284,8 @@ _Kate Sharp | Total Time: 4 hrs_ <br />
 I took feedback from the Open House and feedback from the team to create a new set of mockups for the application. These will be how we base the GUI of Hermes from this point forward. 
 
 #### GUI Working with Chat
-_Eliga Franks | Total Time: 1 hr_ <br />
-[Instructions were updated to detail how the user can use the application in both GUI and command line modes. This includes in detail on how to access each mode.]
+_Eliga Franks | Total Time: 2 hr_ <br />
+I went through and added some functionality to tell if the user is in GUI or Console mode in terms of Boolean values.
 
 ### Burndown
 ![SeniorSoftwareBurndown4](https://user-images.githubusercontent.com/56270807/215558009-532ec6ce-31ba-49da-b510-0a987c270058.png)

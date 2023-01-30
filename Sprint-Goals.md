@@ -260,8 +260,8 @@ _Joel Roth | Total Time: TBD hrs_ <br />
 [TBD, needs input]
 
 #### Chat Screen GUI
-_Dawson Jones | Total Time: TBD hrs_ <br />
-[TBD, needs input]
+_Dawson Jones | Total Time: 1 hrs_ <br />
+We added a button to attach images so we can send embedded images. We also changed some minor theming and padding.
 
 #### Code Restructuring
 _Declan Oberzan | Total Time: TBD hrs_ <br />
@@ -276,8 +276,8 @@ _Eliga Franks | Total Time: TBD hrs_ <br />
 [TBD, needs input]
 
 #### GUI Enhancements
-_Dawson Jones | Joel Roth | Total Time: TBD hrs_ <br />
-[TBD, needs input]
+_Dawson Jones | Joel Roth | Total Time: 5 hrs_ <br />
+We replaced the chat bubbles with a more discord-style UI. It now shows a list of messages with custom profile pictures and usernames. It is cleaner, easier to use, and adds more customization.
 
 #### Final Mockups
 _Kate Sharp | Total Time: TBD hrs_ <br />

@@ -280,8 +280,8 @@ _Dawson Jones | Joel Roth | Total Time: 6 hrs_ <br />
 We replaced the chat bubbles with a more discord-style UI. It now shows a list of messages with custom profile pictures and usernames. It is cleaner, easier to use, and adds more customization.
 
 #### Final Mockups
-_Kate Sharp | Total Time: TBD hrs_ <br />
-[TBD, needs input]
+_Kate Sharp | Total Time: 4 hrs_ <br />
+I took feedback from the Open House and feedback from the team to create a new set of mockups for the application. These will be how we base the GUI of Hermes from this point forward. 
 
 #### GUI Working with Chat
 _Eliga Franks | Total Time: 1 hr_ <br />

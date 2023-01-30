@@ -272,8 +272,8 @@ _Declan Oberzan | Total Time: TBD hrs_ <br />
 [TBD, needs input]
 
 #### Readme Update
-_Eliga Franks | Total Time: TBD hrs_ <br />
-[TBD, needs input]
+_Eliga Franks | Total Time: 1 hr_ <br />
+[Instructions were updated to detail how the user can use the application in both GUI and command line modes. This includes in detail on how to access each mode.]
 
 #### GUI Enhancements
 _Dawson Jones | Joel Roth | Total Time: 6 hrs_ <br />

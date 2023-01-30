@@ -256,8 +256,8 @@ _Sian Tuang | Total Time: TBD hr_ <br />
 [TBD, needs input]
 
 #### Handshake Testing
-_Joel Roth | Total Time: TBD hrs_ <br />
-[TBD, needs input]
+_Joel Roth | Total Time: 3 hrs_ <br />
+We did extensive testing on the handshake process on a local host. The goal was to make sure that throughout the entire connection process between two clients, everything was encrypted and no keys were leaked.
 
 #### Chat Screen GUI
 _Dawson Jones | Total Time: 1 hrs_ <br />
@@ -276,7 +276,7 @@ _Eliga Franks | Total Time: TBD hrs_ <br />
 [TBD, needs input]
 
 #### GUI Enhancements
-_Dawson Jones | Joel Roth | Total Time: 5 hrs_ <br />
+_Dawson Jones | Joel Roth | Total Time: 6 hrs_ <br />
 We replaced the chat bubbles with a more discord-style UI. It now shows a list of messages with custom profile pictures and usernames. It is cleaner, easier to use, and adds more customization.
 
 #### Final Mockups

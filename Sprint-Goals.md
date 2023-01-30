@@ -198,4 +198,114 @@ I updated the sprint documentation to include all new information from sprint 2 
 ### Burndown
 ![image](https://user-images.githubusercontent.com/56270807/199635504-9d153a62-4f13-4b88-a8a2-ab16e5824486.png)
 
-# Sprint 3
+# Sprint 4
+Our sprint goals consist of code documentation and clean up, GUI mockups, GUI final mockups, preparation for file transfer and embedded image transfer.
+
+This includes the following tasks:
+* New chat screen GUI
+* Final researching and documentation for file transfer
+* Final GUI mockups
+* Code restructuring
+* Image transfer
+* Readme updates
+* General GUI enahncements
+* Ability to switch between GUI or console modes
+* Testing our encryption and handshake
+
+### Backlog
+The tasks we worked on for this sprint focused on implementing the encryption method and a basic GUI.
+ 
+| Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
+| ------------- | ------------- | ------------- |
+| Extra Large | Extra Large  | 47.5 hrs  |
+
+### Completed Tasks:
+
+| Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Document Architecture  | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality | A written architecture that details the addition of encryption to the chat service.  |
+| Chat Testing  | QA  | Medium  | Small | As a developer, I want a chat class that won't allow bad inputs and can handle connection issues | A fully functional chat class that can handle situations such as invalid inputs, connection drops, and more.   |
+| Server Testing  | QA  | Medium  | Small | As a developer, I want a server that can gracefully handle invalid inputs  | A fully functional server class that can handle invalid inputs and still behave as expected.  |
+| Client Testing  | QA  | Medium  | Small | As a developer, I want a client that can handle invalid input and other errors | A fully functional chat class that can handle invalid inputs, failed connections, and other unexpected behavior.  |
+| Handshake Class  | Coding  | High  | Large | As a user, I want the app to send encrypted messages securely | An encryption class that can take in a connected socket and carries out a handshake.  |
+| GUI Options  | Research  | Medium  | Small | As a developer, I want a GUI design language that is compatible with python and easy to use | A GUI design language that will integrate well with the existing chat application.  |
+| File Transfer Options  | Research  | Low  | Medium | As a developer, I want a file transfer architecture that is compatible with python and easy to implement | A File Transfer architecture that can support all file formats, sizes, and payload encryption.  |
+| Message Encryption  | Coding  | High  | Small | As a user, I want the app to send encrypted messages securely | Added functionality on chat class. It can encrypt/decrypt a message payload.  |
+| Product Backlog and Project Creation  | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality for the next sprint. | Includes starting architecture and issues for the next sprint. Also, create all needed projects in Github.  |
+
+### Efforts and Priorities
+Our main priorities for this sprint were to continue development and testing for the existing classes and to implement the encryption method. With this in mind, we prioritized QA testing and encryption development. Our testing focused on finding connection errors and error handling for the client, server, and chat classes. Encryption development consisted of implementing our handshake and encryption method. <br />
+
+This sprint also focused on GUI implementation, researching file transfer methods for a future release, and finalizing our branding. For this sprint, we wanted to implement a basic GUI that could interface with our existing backend code. We kept the GUI simple for this sprint, but we have plans to expand upon it in future releases based on existing mockups. Research for this sprint consisted mostly of internet searching for file transfer methods that would work with Python and could be encrypted. Lastly, we finalized our product name to be Hermes and modified the existing branding to fit this name better. 
+    
+### Team Assignments
+- Product Owner: Conner Tucker
+- Project Manager: Kate Sharp
+- Developer: Dawson Jones
+- Developer: Joel Roth
+- Developer: Eliga Franks
+- Developer: Declan Oberzan
+- Developer: Sian Tuang 
+
+#### Create Product Architecture
+_Conner Tucker | Total Time: 8 hrs_ <br />
+Created the Architecture for basic functionality. Included a DFD and description of 3 classes. It adds the chat encryption feature.
+
+#### Create Product Backlog
+_Conner Tucker | Total Time: 6 hrs_ <br />
+Began writing stories and architecture for the next sprint. Included planning and prep for the next sprint. 
+
+#### Create Github Projects and Setup
+_Conner Tucker | Total Time: 2 hrs_ <br />
+Created all needed GitHub projects for sprint 2 and 3 individually and all sprints combined. Included mapping issues, setting up views, and creating workflows.
+
+#### Chat Testing
+_Eliga Franks | Sian Tuang | Total Time: 5 hr_ <br />
+Test the functionality of the class. Focused too much on errors that should be taken care of by mapping between GUI and back end.
+
+#### Server Testing
+_Eliga Franks | Total Time: 3 hrs_ <br />
+I designed a class that mimics a client that connects to our server to test it. This includes sending values as a message and will confirm that the server actually receives it as well.
+
+#### Client Testing
+_Joel Roth | Total Time: 1.5 hrs_ <br />
+Fully commented on client class functionality and added error handling with try/except blocks.
+
+#### Handshake Class Main Method
+_Declan Oberzan | Total Time: 5 hrs_ <br />
+Implemented the client-server handshake. The handshake transfers secret AES 16-byte keys for both the client and server.
+
+#### Modification of Existing Classes to Support Encryption
+_Declan Oberzan | Total Time: 1 hrs_ <br />
+Encryption is integrated with both the chat.py and app.py classes for generic and control messages.
+
+#### Handshake Class Framework
+_Kate Sharp | Total Time: 1 hrs_ <br />
+I created the basic framework of the Handshake class including a functional getKey method that deletes the key. 
+
+#### Handshake Class Key Generation Method
+_Sian Tuang | Total Time: 1 hrs_ <br />
+The method will generate keys with the given curve and secret(generator by python)
+
+#### GUI Options/Implementation
+_Dawson Jones | Total Time: 6 hrs_ <br />
+Created the simplest version of our GUI and connected it with our backend classes.
+
+#### Message Encryption
+_Dawson Jones | Total Time: 1 hr_ <br />
+Created the encryption class. Then found another class that already does what we needed.
+
+#### File Transfer Research
+_Eliga Franks | Total Time: 1 hrs_ <br />
+I research the basic understanding of methods for reading in a file and recreating this in the other side. While being able to be simple and encrypted at the same time.
+
+#### Branding/Mockups
+_Kate Sharp | Total Time: 4 hrs_ <br />
+After the team decided on the name "Hermes" I slightly modified the branding to include a shoe with wings. I also spent time creating some mockups for the login page, loading screen, and chat page. 
+
+#### Documentation
+_Kate Sharp | Total Time: 2 hr_ <br />
+I updated the sprint documentation to include all new information from sprint 2 and added individual user stories to all backlog items. 
+
+### Burndown
+![image](https://user-images.githubusercontent.com/56270807/199635504-9d153a62-4f13-4b88-a8a2-ab16e5824486.png)

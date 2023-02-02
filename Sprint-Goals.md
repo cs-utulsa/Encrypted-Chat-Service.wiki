@@ -264,12 +264,12 @@ _Dawson Jones | Total Time: 1 hrs_ <br />
 We added a button to attach images so we can send embedded images. We also changed some minor theming and padding.
 
 #### Code Restructuring
-_Declan Oberzan | Total Time: TBD hrs_ <br />
-[TBD, needs input]
+_Declan Oberzan | Total Time: 4 hrs_ <br />
+Reoriented code structure and implemented a networked message handling class.
 
 #### Image Transfer
-_Declan Oberzan | Total Time: TBD hrs_ <br />
-[TBD, needs input]
+_Declan Oberzan | Total Time: 4 hrs_ <br />
+Developed a method for networked message fragmentation and binary data encoding/packaging for transfer over a peer to peer network.
 
 #### Readme Update
 _Eliga Franks | Total Time: 1 hr_ <br />

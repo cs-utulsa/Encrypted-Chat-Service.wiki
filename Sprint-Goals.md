@@ -252,8 +252,8 @@ _Conner Tucker | Total Time: 6 hrs_ <br />
 Created the Architecture for file transfer functionality. Included a full description and flow. DFD to be added before work begins.
 
 #### Encryption Testing
-_Sian Tuang | Total Time: TBD hr_ <br />
-[TBD, needs input]
+_Sian Tuang | Total Time: 2 hr_ <br />
+Add some comments to the codes and check all the text are properly encrypted
 
 #### Handshake Testing
 _Joel Roth | Total Time: 3 hrs_ <br />

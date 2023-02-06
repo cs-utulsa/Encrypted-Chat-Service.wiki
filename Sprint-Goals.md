@@ -198,7 +198,7 @@ I updated the sprint documentation to include all new information from sprint 2 
 ### Burndown
 ![image](https://user-images.githubusercontent.com/56270807/199635504-9d153a62-4f13-4b88-a8a2-ab16e5824486.png)
 
-# Sprint 4 (WORK IN PROGRESS)
+# Sprint 4
 Our sprint goals consist of code documentation and clean up, GUI mockups, GUI final mockups, preparation for file transfer and embedded image transfer.
 
 This includes the following tasks:

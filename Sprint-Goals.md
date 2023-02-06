@@ -217,7 +217,7 @@ The tasks we worked on for this sprint focused on implementing the encryption me
  
 | Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
 | ------------- | ------------- | ------------- |
-| Extra Large | Extra Large  | TBD hrs  |
+| Extra Large | Extra Large  | 33 hrs  |
 
 ### Completed Tasks:
 

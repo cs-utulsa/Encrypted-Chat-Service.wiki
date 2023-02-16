@@ -347,9 +347,9 @@ _Kate Sharp | Dawson Jones | Total Time: 3 hrs_ <br />
 We created the buttons to attach and download a file. We also had to create a custom widget to show when a file has been received - and allow you to download it.
 
 #### fInput Class
-_Eliga Franks | Total Time: TBD hrs_ <br />
-TBD
-
+_Eliga Franks | Total Time: 3 hrs_ <br />
+Designed a fInput class that reads in a file and then proceeds to save it as a string and return the exact copy of the file. This will utilize encryption.
+   
 #### Encryption Enhancements
 _Declan Oberzan | Total Time: TBD hrs_ <br />
 TBD
@@ -381,6 +381,7 @@ Declan Oberzan
 Eliga Franks
 * Test 1 - TBD
 * Test 2 - TBD
+* Test 3 - TBD
 * Integration Test - TBD
 
 Dawson Jones

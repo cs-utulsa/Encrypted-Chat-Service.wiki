@@ -383,8 +383,9 @@ Eliga Franks
 * Integration Test - TBD
 
 Dawson Jones
-* Test 1 - TBD
-* Test 2 - TBD
+* Test 1 - Tested the three custom message-type widgets to make sure they stayed formatted in different-sized windows and messages
+* Test 2 - Tested the main screen frames on different sizes and settings to make sure they rendered properly
+* Test 3 - Tested the message box frame to make sure overloading the text box wouldn't result in an error
 
 James Piangno
 * Test 1 - TBD

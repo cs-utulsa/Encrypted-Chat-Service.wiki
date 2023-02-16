@@ -355,8 +355,8 @@ _Declan Oberzan | Total Time: TBD hrs_ <br />
 TBD
 
 #### Full Review and Enhancement
-_Joel Roth | Total Time: TBD hrs_ <br />
-TBD
+_Joel Roth | Total Time: 6 hrs_ <br />
+Cleaned and enhanced code throughout main application classes. Researched and started on custom application window/title bar to replace white top bar.
 
 ### Unit Testing
 
@@ -371,6 +371,7 @@ Kate Sharp
 Joel Roth
 * Test 1 - TBD
 * Test 2 - TBD
+* Test 3 - TBD
 * Integration Test - TBD
 
 Declan Oberzan

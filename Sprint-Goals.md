@@ -360,31 +360,33 @@ TBD
 
 ### Unit Testing
 
-_Conner Tucker
+Conner Tucker
 * Test 1 - TBD
 * Test 2 - TBD
 
-_Kate Sharp
+Kate Sharp
 * Test 1 - TBD
 * Test 2 - TBD
 
-_Joel Roth
+Joel Roth
+* Test 1 - TBD
+* Test 2 - TBD
+* Integration Test - TBD
+
+Declan Oberzan
 * Test 1 - TBD
 * Test 2 - TBD
 
-_Declan Oberzan
+Eliga Franks
+* Test 1 - TBD
+* Test 2 - TBD
+* Integration Test - TBD
+
+Dawson Jones
 * Test 1 - TBD
 * Test 2 - TBD
 
-_Eliga Franks
-* Test 1 - TBD
-* Test 2 - TBD
-
-_Dawson Jones
-* Test 1 - TBD
-* Test 2 - TBD
-
-_James Piangno
+James Piangno
 * Test 1 - TBD
 * Test 2 - TBD
 

@@ -369,10 +369,10 @@ Kate Sharp
 * Test 2 - TBD
 
 Joel Roth
-* Test 1 - TBD
-* Test 2 - TBD
-* Test 3 - TBD
-* Integration Test - TBD
+* Test 1 - connect() in hserver.py ...
+* Test 2 - sendMsg() in hserver.py ...
+* Test 3 - parseMessage() in app.py ...
+* Integration Test - 
 
 Declan Oberzan
 * Test 1 - TBD

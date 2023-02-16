@@ -343,8 +343,8 @@ _Declan Oberzan | Total Time: TBD hr_ <br />
 TBD
 
 #### GUI for File Transfer
-_Kate Sharp | Dawson Jones | Total Time: TBD hrs_ <br />
-TBD
+_Kate Sharp | Dawson Jones | Total Time: 3 hrs_ <br />
+We created the buttons to attach and download a file. We also had to create a custom widget to show when a file has been received - and allow you to download it.
 
 #### fInput Class
 _Eliga Franks | Total Time: TBD hrs_ <br />

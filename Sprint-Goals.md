@@ -379,10 +379,11 @@ Declan Oberzan
 * Test 2 - TBD
 
 Eliga Franks
-* Test 1 - TBD
-* Test 2 - TBD
-* Test 3 - TBD
-* Integration Test - TBD
+* Test 1 - test reading in the file multiple times and all successfully printed the contents of each file to the console.
+* Test 2 - tested getFileName from a designated list of files and all returned the correct file name.
+* Test 3 - Tested fCreateFile and was able create the file with the correct content in a designated location and returned error if wrong.
+Integration test ran within the chat class
+* Integration Test - Successfully read in a file and returned its name. Then in the same instance successfully copied those contents to a specific designated path within the project.
 
 Dawson Jones
 * Test 1 - Tested the three custom message-type widgets to make sure they stayed formatted in different-sized windows and messages

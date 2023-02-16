@@ -289,3 +289,89 @@ I went through and added some functionality to tell if the user is in GUI or Con
 
 ### Burndown
 ![SeniorSoftwareBurndown4](https://user-images.githubusercontent.com/56270807/215558009-532ec6ce-31ba-49da-b510-0a987c270058.png)
+
+# Sprint 5
+TBD
+
+This includes the following tasks:
+* TBD
+* TBD
+* TBD
+
+### Backlog
+The tasks we worked on for this sprint focused on implementing the encryption method and a basic GUI.
+ 
+| Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
+| ------------- | ------------- | ------------- |
+| Large | Extra Large  | TBD hrs  |
+
+### Completed Tasks:
+
+| Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Document Architecture for File Transfer | Documentation  | High  | Medium | As a developer I want clear documentation for the chat application functionality | A written architecture that details the addition of file transfer to the chat service.  |
+| Encryption Testing  | QA  | Medium  | Small | As a developer, I want our encryption to be robust, properly encrypt and decrypt messages | Fully functional and reliable encryption method which secures messages.  |
+| Handshake Testing  | QA  | Medium  | Small | As a developer, I want a handshake process that is functional and reliable  | A fully functional handshake class that can establish connections consistently and properly handle encryption setup.  |
+| Chat Screen GUI  | Coding  | High  | Large | As a user, I want the app to have a clean and easy to use GUI | A fully functional GUI, with space for future functionality, that can display messages in a easy to use format.  |
+| Code Restructuring | Coding  | Medium  | Medium | As a developer, I want backend code that is easy to understand and build functionality based off | Fully commented and lightweight backend code which makes adding functionality easy.  |
+| Image Transfer  | Coding  | Medium  | High | As a developer, I want images to be able to be sent, with encryption, and displayed in the chat. | Images can be sent in a encrypted format efficiently and displayed properly.  |
+| Update Readme  | Documentation  | Medium  | Small | As a user, I want a readme included with the application that provides useful information | Readme should include information on how the application works and how to use it.  |
+| GUI Enhancement  | Coding  | High  | High | As a developer I want a clean UI which includes space for future functionality. | GUI should have a clear format, be easy to use, easy to add functionality to and be fully functional.  |
+| Final Mockups  | Documentation  | High  | High | As a developer I want a clean mockups to base the GUI off. | Mockups should cover all main parts of GUI and give direction for what the GUI should look like.  |
+| GUI Working with Chat  | Coding  | High  | Low | As a developer I want to ensure that all functionality working in command line mode, also functions for GUI mode. | GUI mode should have all the same functionality that command line mode does.  |
+
+### Efforts and Priorities
+Our main priorities for this sprint were to make improvements to our GUI. After the open house, the feedback we got pointed us towards needing a better user experience. We hope to achieve that in this sprint, along with improvements to our backend code and preparations for file transfer. In our GUI, we mainly wanted to get the chat screen in a better state. This would include a cleaner look, profile pictures and usernames. Along with this, we want to finish testing our work from last sprint and improve the readme that comes with our application <br />
+
+    
+### Team Assignments
+- Product Owner: Conner Tucker
+- Project Manager: Kate Sharp
+- Developer: Dawson Jones
+- Developer: Joel Roth
+- Developer: Eliga Franks
+- Developer: Declan Oberzan
+- Developer: Sian Tuang 
+
+#### Create File Transfer Architecture
+_Conner Tucker | Total Time: 6 hrs_ <br />
+Created the Architecture for file transfer functionality. Included a full description and flow. DFD to be added before work begins.
+
+#### Encryption Testing
+_Sian Tuang | Total Time: 2 hr_ <br />
+Add some comments to the codes and check all the text are properly encrypted
+
+#### Handshake Testing
+_Joel Roth | Total Time: 3 hrs_ <br />
+We did extensive testing on the handshake process on a local host. The goal was to make sure that throughout the entire connection process between two clients, everything was encrypted and no keys were leaked.
+
+#### Chat Screen GUI
+_Dawson Jones | Total Time: 1 hrs_ <br />
+We added a button to attach images so we can send embedded images. We also changed some minor theming and padding.
+
+#### Code Restructuring
+_Declan Oberzan | Total Time: 4 hrs_ <br />
+Reoriented code structure and implemented a networked message handling class.
+
+#### Image Transfer
+_Declan Oberzan | Total Time: 4 hrs_ <br />
+Developed a method for networked message fragmentation and binary data encoding/packaging for transfer over a peer to peer network.
+
+#### Readme Update
+_Eliga Franks | Total Time: 1 hr_ <br />
+Instructions were updated to detail how the user can use the application in both GUI and command line modes. This includes in detail on how to access each mode.
+
+#### GUI Enhancements
+_Dawson Jones | Joel Roth | Total Time: 6 hrs_ <br />
+We replaced the chat bubbles with a more discord-style UI. It now shows a list of messages with custom profile pictures and usernames. It is cleaner, easier to use, and adds more customization.
+
+#### Final Mockups
+_Kate Sharp | Total Time: 4 hrs_ <br />
+I took feedback from the Open House and feedback from the team to create a new set of mockups for the application. These will be how we base the GUI of Hermes from this point forward. 
+
+#### GUI Working with Chat
+_Eliga Franks | Total Time: 2 hr_ <br />
+I went through and added some functionality to tell if the user is in GUI or Console mode in terms of Boolean values.
+
+### Burndown
+

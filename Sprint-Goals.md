@@ -388,8 +388,9 @@ Dawson Jones
 * Test 3 - Tested the message box frame to make sure overloading the text box wouldn't result in an error
 
 James Piangno
-* Test 1 - TBD
-* Test 2 - TBD
+* Test 1: connect() method on the App class. It should prompt a message box to decide for client and server. Everything work as expected, there are more implementations needed in the method which should be done in the future sprint.
+* Test 2: connect() method from the client side. The client attempts to connect with the server 5 times. Tested with correct and incorrect inputs(ip and port). It work as expected so far.
+* Test 3: on_closing() method on the App class. The program should with all the connections. It closed as expected.
 
 ### Burndown
 ![Burndown5](https://user-images.githubusercontent.com/56270807/219246297-6edd80e0-a028-4493-ba24-6084e6d4085e.png)

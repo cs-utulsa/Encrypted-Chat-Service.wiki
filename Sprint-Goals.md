@@ -339,8 +339,8 @@ _Conner Tucker | Total Time: 6 hrs_ <br />
 Created the Architecture for file transfer functionality. Will be completed and uploaded to wiki when DFD is complete
 
 #### Modification of Encrypt Class
-_Declan Oberzan | Total Time: TBD hr_ <br />
-TBD
+_Declan Oberzan | Total Time: 2 <br />
+Modified encrypt class to allow for advanced message fragmentation.  
 
 #### GUI for File Transfer
 _Kate Sharp | Dawson Jones | Total Time: 3 hrs_ <br />
@@ -351,8 +351,8 @@ _Eliga Franks | Total Time: 3 hrs_ <br />
 Designed a fInput class that reads in a file and then proceeds to save it as a string and return the exact copy of the file. This will utilize encryption.
    
 #### Encryption Enhancements
-_Declan Oberzan | Total Time: TBD hrs_ <br />
-TBD
+_Declan Oberzan | Total Time: 3 <br />
+Message encryption now fits a fixed block so packets are no longer confused.
 
 #### Full Review and Enhancement
 _Joel Roth | Total Time: 6 hrs_ <br />

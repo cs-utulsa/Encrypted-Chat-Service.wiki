@@ -365,9 +365,11 @@ Conner Tucker
 * Test 2 - TBD
 
 Kate Sharp
-* Test 1
+* Test 1 - The encrypt() function in the ENEncrypt class is being unit tested to verify that the messages are being encrypted before they are sent. This function is a core component of our application, so it is important to verify that it functions as intended. The test inputs a sample of text and a randomly generated key to the ENEncrypt class to be encrypted and verifies that the output is not the same as the input. This test covers that the message is not being sent in plain text. It does not verify the integrity or strength of the encryption.
 
-* Test 2 - TBD
+* Test 2 - The decrypt() function in the ENEncrypt class is being unit tested to verify that the messages are being encrypted before they are sent. This function is a core component of Hermes, so it is important to verify that it functions as intended. The test encrypts a sample of text with a randomly generated key and then decrypts the encrypted output. It takes the decrypted text and compares it to the original to verify that it decrypted properly. This test covers that the message is being decrypted properly, it does not verify the strength of the encryption. 
+
+* Test 3 - The unpad() function in the ENEcrypt class is being unit tested to verify that the padding added to the messages before in encryption is properly removed after. Verification of this function is important because the padding could negatively affect the integrity of the message and could modify it. This test pads a sample of text and then calls the unpad() function to remove the padding. The test verifies that the resulting text is the same as the original. This test covers the removal of padding, it does not verify the integrity of the encryption. 
 
 Joel Roth
 * Test 1 - connect() in hserver.py. This is being tested because ...

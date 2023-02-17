@@ -372,11 +372,15 @@ Kate Sharp
 * Test 3 - The unpad() function in the ENEcrypt class is being unit tested to verify that the padding added to the messages before in encryption is properly removed after. Verification of this function is important because the padding could negatively affect the integrity of the message and could modify it. This test pads a sample of text and then calls the unpad() function to remove the padding. The test verifies that the resulting text is the same as the original. This test covers the removal of padding, it does not verify the integrity of the encryption. 
 
 Joel Roth
-* Test 1 - connect() in hserver.py. This is being tested because ...
-     * Inputs and there ranges:
-     * This test covers ...
-* Test 2 - sendMsg() in hserver.py. This is being tested because ...
-* Test 3 - parseMessage() in app.py. This is being tested because ...
+* Test 1 - connect() in hserver.py. This is being tested because it is a core part of Hermes. If there is no connection between a server or client, there is no chat service to be had.
+     * Inputs: given IP address and port when a server is created
+     * This test covers all cases that could happen with connect(). The server binds itself to the given address and waits for a connection which it then adds to an array list. If no connection is made, error message is printed and returns none.
+* Test 2 - sendMsg() in hserver.py. SendMsg() is also core functionality of Hermes. This function is critical because it allows for the server host to send messages to clients.
+     * Inputs: an ASCII string, and a socket to exclude. 
+     * This test accounts for all sockets stored in the socket array. It does not account for malformed messages.
+* Test 3 - parseMessage() in app.py. This method is crucial in being able to send and receive messages so that the GUI knows how to handle the message that is coming in.
+     * Input: an ASCII message
+     * This test covers all message types that can be sent, and assumes each message is formatted correctly. It breaks the message into pieces and passes it to its own message handler where additional checks are made. 
 * Integration Test - 
 
 Declan Oberzan

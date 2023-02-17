@@ -381,7 +381,10 @@ Joel Roth
 * Test 3 - parseMessage() in app.py. This method is crucial in being able to send and receive messages so that the GUI knows how to handle the message that is coming in.
      * Input: an ASCII message
      * This test covers all message types that can be sent, and assumes each message is formatted correctly. It breaks the message into pieces and passes it to its own message handler where additional checks are made. 
-* Integration Test - 
+* Integration Test - hclient.py and hserver.py. This is the core of our application. These classes allow for the connection of between two hosts and allows for all other functionality that we have implemented.
+     * This test will focus on the connection that happens when both classes are run.
+     * The test completes successfully when server is running, and client attempts a connection. It fails when: client is run before the server, if given the wrong IP, or if the shared encryption key fails to be sent or received properly.
+     * This test did not focus on encryption between the hosts. However, it was noted that it has not failed once since its full release into the product. 
 
 Declan Oberzan
 * Test 1 - TBD

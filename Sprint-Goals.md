@@ -365,7 +365,8 @@ Conner Tucker
 * Test 2 - TBD
 
 Kate Sharp
-* Test 1 - TBD
+* Test 1
+
 * Test 2 - TBD
 
 Joel Roth

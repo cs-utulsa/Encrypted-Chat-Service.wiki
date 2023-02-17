@@ -339,7 +339,7 @@ _Conner Tucker | Total Time: 6 hrs_ <br />
 Created the Architecture for file transfer functionality. Will be completed and uploaded to wiki when DFD is complete
 
 #### Modification of Encrypt Class
-_Declan Oberzan | Total Time: 2 <br />
+_Declan Oberzan | Total Time: 2_ <br />
 Modified encrypt class to allow for advanced message fragmentation.  
 
 #### GUI for File Transfer

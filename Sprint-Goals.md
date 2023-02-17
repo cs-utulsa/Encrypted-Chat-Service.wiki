@@ -351,7 +351,7 @@ _Eliga Franks | Total Time: 3 hrs_ <br />
 Designed a fInput class that reads in a file and then proceeds to save it as a string and return the exact copy of the file. This will utilize encryption.
    
 #### Encryption Enhancements
-_Declan Oberzan | Total Time: 3 <br />
+_Declan Oberzan | Total Time: 3_ <br />
 Message encryption now fits a fixed block so packets are no longer confused.
 
 #### Full Review and Enhancement

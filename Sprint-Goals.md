@@ -391,11 +391,20 @@ Declan Oberzan
 * Test 2 - TBD
 
 Eliga Franks
-* Test 1 - test reading in the file multiple times and all successfully printed the contents of each file to the console.
+* Test 1 - tested reading in the file multiple times and all successfully printed the contents of each file to the console.
+* The purpose is to make sure the file can be read in.
+* The code was automated to read in an array of files to list in.
 * Test 2 - tested getFileName from a designated list of files and all returned the correct file name.
+* The purpose is to get the files name from the file that is imported in.
+* The code was automated to list the names of the files read in.
 * Test 3 - Tested fCreateFile and was able create the file with the correct content in a designated location and returned error if wrong.
-Integration test ran within the chat class
+Integration test ran within the chat class.
+* The purpose was to be able to make sure the files were making a 1 to 1 in the designated location. 
+* The code was automated to return each selected files in a specified location and Manually check to see if they are a 1 to 1.
+
 * Integration Test - Successfully read in a file and returned its name. Then in the same instance successfully copied those contents to a specific designated path within the project.
+*purpose is to make sure the fInput Class all works in accord to issue 66.
+*was manually test with several different file types.
 
 Dawson Jones
 * Test 1 - Tested the three custom message-type widgets to make sure they stayed formatted in different-sized windows and messages

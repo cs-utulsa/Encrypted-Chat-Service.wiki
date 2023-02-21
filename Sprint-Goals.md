@@ -361,8 +361,9 @@ Cleaned and enhanced code throughout main application classes. Researched and st
 ### Unit Testing
 
 Conner Tucker
-* Test 1 - TBD
-* Test 2 - TBD
+* Test 1 - The read input function is used to intake chat messages from the user. This is one of the most basic and important parts of our application and therefore must function correctly. Inputs included all letters of the alphabet and numbers. Result was all inputs where accepted. 
+* Test 2 - The parseMessage function is used to prepare raw data to be encrypted. This could either be file, image or message data. Without this method, our encryption and transmission would be unable to function. Inputs included a .txt file, a image and several messages. All where correctly parsed. 
+* Test 3 - the sendMessage function is used to interact with the socket to transmit a message that has been parsed and encrypted. Even though this method is small, it is very important and must be functional. Inputs included standard messages and all where correctly sent.
 
 Kate Sharp
 * Test 1 - The encrypt() function in the ENEncrypt class is being unit tested to verify that the messages are being encrypted before they are sent. This function is a core component of our application, so it is important to verify that it functions as intended. The test inputs a sample of text and a randomly generated key to the ENEncrypt class to be encrypted and verifies that the output is not the same as the input. This test covers that the message is not being sent in plain text. It does not verify the integrity or strength of the encryption.
@@ -389,6 +390,7 @@ Joel Roth
 Declan Oberzan
 * Test 1 - TBD
 * Test 2 - TBD
+* Test 3 - TBD
 
 Eliga Franks
 * Test 1 - tested reading in the file multiple times and all successfully printed the contents of each file to the console.

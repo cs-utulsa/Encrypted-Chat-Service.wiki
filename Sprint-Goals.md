@@ -388,9 +388,9 @@ Joel Roth
      * This test did not focus on encryption between the hosts. However, it was noted that it has not failed once since its full release into the product. 
 
 Declan Oberzan
-* Test 1 - TBD
-* Test 2 - TBD
-* Test 3 - TBD
+* Test 1 - Tested  AES key generation pair. Both the client and server keys should be randomized 16 bytes. One key should be used for encrypting data so send to client. One should be used for decrypting data from the client. This test helped reduce errors that could occur from bad key values.
+* Test 2 - Tested handshake() asymmetric key generation for initial client-server handshake. Both the client and the server generate an asymmetric key pair and send the corresponding public key to the other party successfully.
+* Test 3 - Tested getData() in the message class. This function is used for preparing message data for transmit over raw TCP sockets. This test encompassed building packet payloads of different sizes and encodings.
 
 Eliga Franks
 * Test 1 - tested reading in the file multiple times and all successfully printed the contents of each file to the console.

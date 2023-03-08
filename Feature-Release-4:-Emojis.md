@@ -13,19 +13,19 @@ In the chat screen, a button needs to be added for emojis. This should then brin
 
 As stated above, emojis will not be transferred as images. So, the code we have for embedded image transfer will not be usable. When an emoji is identified in a message, it must be displayed embedded in text. When a user is typing and selects and emoji, it should be displayed embedded on the chat bar if possible. 
 
-## Emojis to be Used:
-Smile - :1F603:
-Laugh - :1F602:
-Wink - :1F609:
-Hearts - :1F970:
-Kiss - :1F618:
-Thinking - :1F914:
-Shush - :1F92B:
-Eyes Rolling - :1F644:
-Sleeping - :1F634:
-Sick - :1F922:
-Hot - :1F975:
-Cold - :1F976:
-Frown - :2639:
-Thumbs Up - :1F44D:
-Thumbs Down - :1F44E:
+## Emojis to be Used:  
+Smile - :1F603:  
+Laugh - :1F602:  
+Wink - :1F609:  
+Hearts - :1F970:  
+Kiss - :1F618:  
+Thinking - :1F914:  
+Shush - :1F92B:  
+Eyes Rolling - :1F644:  
+Sleeping - :1F634:  
+Sick - :1F922:  
+Hot - :1F975:  
+Cold - :1F976:  
+Frown - :2639:  
+Thumbs Up - :1F44D:  
+Thumbs Down - :1F44E:  

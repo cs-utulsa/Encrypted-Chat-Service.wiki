@@ -4,7 +4,7 @@ This document covers the architecture for file transfer. While creating this fun
 Before we implement emojis, file transfer must be complete. 
   
 ## Major Backend Components
-The backend for emojis will utilize the our emoji pack which can be found in our application's files. Besides this, we will need a way to communicate that a emoji is in a message. This will be done by having all chat messages scanned before being display. Emojis will be denoted by having a colon on either side of an emoji's ID. For example, the emoji for a smile would be :smile:, which can easily be detected by scanning through a message. In this scanning, we will look for any work with a colon on either side and no spaces. 
+The backend for emojis will utilize the our emoji pack which can be found in our application's files. Besides this, we will need a way to communicate that a emoji is in a message. This will be done by having all chat messages scanned before being display. Emojis will be denoted by having a colon on either side of an emoji's ID. For example, the emoji for a smile would be : smile :, which can easily be detected by scanning through a message. In this scanning, we will look for any work with a colon on either side and no spaces. 
 
 Once a emoji is found in a message, it will need to be displayed on the front end. No images are transferred to send emojis, only text. This keeps messaging quick and avoids using bandwidth when not needed. 
 

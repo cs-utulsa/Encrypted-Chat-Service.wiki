@@ -549,5 +549,6 @@ James Piangno
 * Test 3 -Tested addEmoji() this method handled all the functionality of emojis. From creating the display for the emoji menu to displaying the emoji in the text bar. Tested if an emoji can be selected, they are displayed correctly in the menu and sent across users.
 
 ### Burndown
+![image](https://user-images.githubusercontent.com/56270807/228725477-71e18628-be2d-4a76-a245-7abfe0de5cef.png)
 
 

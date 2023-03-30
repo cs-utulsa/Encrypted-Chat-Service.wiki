@@ -489,7 +489,7 @@ _James Piangno | Total Time: 7 hrs_ <br />
 Created the menu for the emojis that displays when the "add emoji" button is pressed by the user. This issue took two sprints to complete.
 
 #### Modification of Existing Classes to Support Sending a File
-_James Piangno and Eliga Franks | Total Time: 2 hrs_ <br />
+_James Piangno and Eliga Franks | Total Time: 3 hrs_ <br />
 Ensured that files are properly formatted and sent, including passing the name of the file and the file type as it is sent. 
 
 #### Displaying Emojis in the Chat Bar
@@ -499,6 +499,10 @@ Modified existing code to properly display the emoji image instead of the associ
 #### Network Enhancements
 _Declan Oberzan | Total Time: 10 hrs_ <br />
 Modified existing files to increase stability of the application when sending a large number of packets. 
+
+#### Message Scanning & Displaying Emojis
+_Joel Roth and Eliga Franks | Total Time 2 hrs_ <br />
+Added support for scanning and displaying emojis. Currently still working on getting text form to convert to emoji.
 
 ### Unit Testing
 

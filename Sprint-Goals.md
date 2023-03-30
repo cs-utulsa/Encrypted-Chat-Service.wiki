@@ -489,7 +489,7 @@ _James Piangno | Total Time: 7 hrs_ <br />
 Created the menu for the emojis that displays when the "add emoji" button is pressed by the user. This issue took two sprints to complete.
 
 #### Modification of Existing Classes to Support Sending a File
-_James Piangno Eliga Franks | Total Time: 2 hrs_ <br />
+_James Piangno and Eliga Franks | Total Time: 2 hrs_ <br />
 Ensured that files are properly formatted and sent, including passing the name of the file and the file type as it is sent. 
 
 #### Displaying Emojis in the Chat Bar

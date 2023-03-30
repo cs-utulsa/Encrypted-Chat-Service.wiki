@@ -501,7 +501,7 @@ _Declan Oberzan | Total Time: 10 hrs_ <br />
 Modified existing files to increase stability of the application when sending a large number of packets. 
 
 #### Message Scanning & Displaying Emojis
-_Joel Roth and Eliga Franks | Total Time 2 hrs_ <br />
+_Joel Roth and Eliga Franks | Total Time 7.5 hrs_ <br />
 Added support for scanning and displaying emojis. Currently still working on getting text form to convert to emoji.
 
 ### Unit Testing

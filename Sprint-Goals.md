@@ -421,3 +421,88 @@ James Piangno
 ### Burndown
 ![Burndown5](https://user-images.githubusercontent.com/56270807/219246297-6edd80e0-a028-4493-ba24-6084e6d4085e.png)
 
+# Sprint 6
+In this sprint, we worked to finish up file transfer, implement backend emoji handling and front end menus for using emojis.
+
+This includes the following tasks:
+* TBD, list stories
+
+### Backlog
+The tasks we worked on for this sprint focused on implementing the encryption method and a basic GUI.
+ 
+| Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
+| ------------- | ------------- | ------------- |
+| Large | Large  | TBD hrs  |
+
+### Completed Tasks:
+
+(list closed issues, will need time put in for each issue that was closed from the person that worked on it)
+
+| Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Architecture for Emojis  | Documentation  | Medium  | Large | As a developer, I want fully written architecture to give direction next sprint. | Fully written architecture and stories for the coming sprint.  |
+
+### Efforts and Priorities
+TBD <br />
+
+    
+### Team Assignments
+- Product Owner: Conner Tucker
+- Project Manager: Kate Sharp
+- Developer: Dawson Jones
+- Developer: Joel Roth
+- Developer: Eliga Franks
+- Developer: Declan Oberzan
+- Developer: Sian Tuang 
+
+#### Example
+_Conner Tucker | Total Time: TBD hrs_ <br />
+Created the Architecture for file transfer functionality. Will be completed and uploaded to wiki when DFD is complete
+
+#### Architecture for Emojis
+_Conner Tucker | Total Time: 7 hrs_ <br />
+Created the architecture, wrote stories for and gathered the list for emojis. This included deciding which emojis to include and what was needed to get them working
+
+### Unit Testing
+
+Conner Tucker
+* Test 1 -  
+* Test 2 - 
+* Test 3 - 
+
+Kate Sharp
+* Test 1 - 
+* Test 2 - 
+* Test 3 - 
+
+Joel Roth
+* Test 1 - 
+* Test 2 - 
+* Test 3 - 
+* Integration Test - 
+
+Declan Oberzan
+* Test 1 - 
+* Test 2 - 
+* Test 3 - 
+
+Eliga Franks
+* Test 1 - 
+* Test 2 - 
+* Test 3 - 
+
+* Integration Test - 
+
+Dawson Jones
+* Test 1 - 
+* Test 2 - 
+* Test 3 - 
+
+James Piangno
+* Test 1 - 
+* Test 2 - 
+* Test 3 -
+
+### Burndown
+
+

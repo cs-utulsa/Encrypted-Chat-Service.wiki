@@ -425,8 +425,13 @@ James Piangno
 In this sprint, we worked to finish up file transfer, implement backend emoji handling and front end menus for using emojis.
 
 This includes the following tasks:
-* TBD, list stories
-
+* Emoji menu
+* Emoji chat display
+* GUI Improvements
+* Menu bar improvements
+* Settings menu improvements
+* Avatar photo support
+* Unit Testing
 ### Backlog
 The tasks we worked on for this sprint focused on implementing the encryption method and a basic GUI.
  
@@ -443,7 +448,7 @@ The tasks we worked on for this sprint focused on implementing the encryption me
 | Architecture for Emojis  | Documentation  | Medium  | Large | As a developer, I want fully written architecture to give direction next sprint. | Fully written architecture and stories for the coming sprint.  |
 
 ### Efforts and Priorities
-TBD <br />
+Our main priorities for this sprint were to implement support for in chat emojis, personalization settings, and general GUI improvements. We planned for the emoji feature to be a large effort to implement and it turned out as expected. We largely finished implementation of emojis and updating the settings panel and plan to continue polishing these features in the next sprint. <br />
 
     
 ### Team Assignments
@@ -455,13 +460,45 @@ TBD <br />
 - Developer: Declan Oberzan
 - Developer: Sian Tuang 
 
-#### Example
-_Conner Tucker | Total Time: TBD hrs_ <br />
-Created the Architecture for file transfer functionality. Will be completed and uploaded to wiki when DFD is complete
-
 #### Architecture for Emojis
 _Conner Tucker | Total Time: 7 hrs_ <br />
-Created the architecture, wrote stories for and gathered the list for emojis. This included deciding which emojis to include and what was needed to get them working
+Created the architecture, wrote stories for and gathered the list for emojis. This included deciding which emojis to include and what was needed to get them working.
+
+#### Sprint Goals Documentation
+_Conner Tucker, Kate Sharp | Total Time: 3 hrs_ <br />
+Templated and wrote the documentation for sprint 6 goals.
+
+#### Mockup for Emoji menu
+_Kate Sharp | Total Time: 1 hr_ <br />
+Created the Architecture for file transfer functionality. Will be completed and uploaded to wiki when DFD is complete.
+
+#### GUI Flow Testing
+_Kate Sharp | Total Time: 2 hrs_ <br />
+Tested various areas of the application from the perspective of a normal user and noting or making changes to the application GUI. 
+
+#### GUI Top Bar Replacement
+_Joel Roth | Total Time: 8 hrs_ <br />
+Created a custom top bar to close the application that fits and changes with the theme.
+
+#### GUI Settings Menu
+_Dawson Jones | Total Time: TBD hrs_ <br />
+TBD
+
+#### Menu for Emojis
+_James Piangno | Total Time: 7 hrs_ <br />
+Created the menu for the emojis that displays when the "add emoji" button is pressed by the user. This issue took two sprints to complete.
+
+#### Modification of Existing Classes to Support Sending a File
+_James Piangno | Total Time: 2 hrs_ <br />
+Ensured that files are properly formatted and sent, including passing the name of the file and the file type as it is sent. 
+
+#### Displaying Emojis in the Chat Bar
+_James Piangno | Total Time: 2 hrs_ <br />
+Modified existing code to properly display the emoji image instead of the associated image code in the chat bar. 
+
+#### Network Enhancements
+_Declan Oberzan | Total Time: 10 hrs_ <br />
+Modified existing files to increase stability of the application when sending a large number of packets. 
 
 ### Unit Testing
 
@@ -471,9 +508,9 @@ Conner Tucker
 * Test 3 - 
 
 Kate Sharp
-* Test 1 - 
-* Test 2 - 
-* Test 3 - 
+* Test 1 - The change_theme() function is being unit tested to verify that the theme is properly changing across the application. This is a core effect of our personalization feature, so it is important to verify it functions as intended. The test inserts a precoded theme from the application and displays it for visual check. 
+* Test 2 - The get_prof_pic() function is being unit tested to verify the application is properly grabbing the set profile photo. This is a core effect of our personalization feature, so it is important to verify its functionality. The test calls get_profile_pic() to ensure it returns the correct photo.
+* Test 3 - The sendImageMessage() function is being unit tested to verify the application sends a message containing an image properly. The test feeds an image path and verifies it adds it to the text list after sending the message. 
 
 Joel Roth
 * Test 1 - 
@@ -487,21 +524,29 @@ Declan Oberzan
 * Test 3 - 
 
 Eliga Franks
-* Test 1 - 
-* Test 2 - 
-* Test 3 - 
+* Test 1 - Stress tested connecting to the server. Set up a script to connect and disconnect multiple users at once.
+The purpose was to see that multiple user can connect to the server.
+The code was automated to take in a mass amount of clients and see that they would successfully connect to a server. This was done locally.
+* Test 2 - Stress tested connecting to the client. Set up a script to connect and disconnect multiple users at once.
+The purpose of stress testing the client is to make sure that errors arise in starting the client up that would inherently cause later problems.
+The code was automated to start us a mass amount of clients and individually went in and made sure these started without problems.
+* Test 3 - Stress test starting up in GUI mode. Set up a script to run GUI mode in simultaneously having a preset string being entered.
+The purpose was to see if multiple users typing on the GUI at once would break it in mass amounts.
+The code was automated to have multiple user connect via the GUI.
 
-* Integration Test - 
+* Integration Test - Stress tested switch from Console and GUI mode and the other way.
+The purpose of this was to just make sure that we can seamlessly go back in forth between console and GUI for testing.
+The code was automated to start a server and switch between console and GUI mode on a large number scale of servers.
 
 Dawson Jones
-* Test 1 - 
-* Test 2 - 
-* Test 3 - 
+* Test 1 - Tested the set_config() function to make sure the config.txt file was being read and applied properly to the app.
+* Test 2 - Tested the save_config() function to make sure the settings window inputs could properly save configurations to the config.txt file.
+* Test 3 - Tested the get_prof_pic() function to make sure the profile pictures were correctly being saved to the config file and used in future executions of the app
 
 James Piangno
-* Test 1 - 
-* Test 2 - 
-* Test 3 -
+* Test 1 - Tested putInTextBox() method to make sure the emoji is shown in the text box before the user send the emoji
+* Test 2 - Tested how difficult it is to add an emoji to the current list of emojis in the menu. It is a matter of finding out the emoji's Unicode and add that Unicode to an array of string called allEmoji. It is just as simple as finding out the emoji name and add it to the emoji list.
+* Test 3 -Tested addEmoji() this method handled all the functionality of emojis. From creating the display for the emoji menu to displaying the emoji in the text bar. Tested if an emoji can be selected, they are displayed correctly in the menu and sent across users.
 
 ### Burndown
 

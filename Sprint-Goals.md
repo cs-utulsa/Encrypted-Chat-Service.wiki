@@ -518,9 +518,9 @@ Kate Sharp
 * Test 3 - The sendImageMessage() function is being unit tested to verify the application sends a message containing an image properly. The test feeds an image path and verifies it adds it to the text list after sending the message. 
 
 Joel Roth
-* Test 1 - 
-* Test 2 - 
-* Test 3 - 
+* Test 1 - regular expression for finding emoji codes. The purpose of this test is to ensure that the RegEx detects all of the emoji codes it needs to. Script tested the expression for all forms of the codes defined in the architecture, similar but wrong codes, and strings with other words along with the codes.
+* Test 2 - getPos() method & utilization in GUI. The purpose of this test was to ensure that the getPos() method was returning correct and usable coordinates of the cursor while on the GUI window, and if the move() method was receiving these coordinates along with the event coordinates of where the cursor clicked the title bar. This test ensured the solving of the behavior of the cursor moving to the top left corner of the window every time the GUI window was moved around the screen.
+* Test 3 - move() method & it's event values. The purpose of this test was to ensure that it was using the event values correctly, and that it was getting values from getPos() method. Inputs for this test were given values of rough areas of the GUI, like left corner, center, or right corner.
 
 Declan Oberzan
 * Test 1 - 

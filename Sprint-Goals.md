@@ -507,9 +507,10 @@ Added support for scanning and displaying emojis. Currently still working on get
 ### Unit Testing
 
 Conner Tucker
-* Test 1 -  
-* Test 2 - 
-* Test 3 - 
+* Test 1 -  Tested the encrypt method to ensure it could encrypt any text input, including numbers, letters and some symbols. This is central to our application and must work properly. I found no issue with any of the inputs I came up with.
+* Test 2 - Tested the decrypt method, making sure all outputs from the encrypt method were properly decrypted. Found no issues with it. 
+* Test 3 - Tested the handshake method, want to ensure a connection would be established normally. Ran many tests, including on local and over the internet. Found no issues. 
+* Integration Test - Wanted to ensure the new emoji menu would update it's color scheme when the theme is changed. The new emoji menu still needs the same top bar as the main, but this worked without issue.
 
 Kate Sharp
 * Test 1 - The change_theme() function is being unit tested to verify that the theme is properly changing across the application. This is a core effect of our personalization feature, so it is important to verify it functions as intended. The test inserts a precoded theme from the application and displays it for visual check. 
@@ -520,7 +521,6 @@ Joel Roth
 * Test 1 - 
 * Test 2 - 
 * Test 3 - 
-* Integration Test - 
 
 Declan Oberzan
 * Test 1 - 

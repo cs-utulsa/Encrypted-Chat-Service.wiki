@@ -481,8 +481,8 @@ _Joel Roth | Total Time: 8 hrs_ <br />
 Created a custom top bar to close the application that fits and changes with the theme.
 
 #### GUI Settings Menu
-_Dawson Jones | Total Time: TBD hrs_ <br />
-TBD
+_Dawson Jones | Total Time: 6 hrs_ <br />
+Created the settings menu that allows a user to store their name, profile picture, and theme throughout multiple uses.
 
 #### Menu for Emojis
 _James Piangno | Total Time: 7 hrs_ <br />

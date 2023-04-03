@@ -523,9 +523,9 @@ Joel Roth
 * Test 3 - move() method & it's event values. The purpose of this test was to ensure that it was using the event values correctly, and that it was getting values from getPos() method. Inputs for this test were given values of rough areas of the GUI, like left corner, center, or right corner.
 
 Declan Oberzan
-* Test 1 - 
-* Test 2 - 
-* Test 3 - 
+* Test 1 - Tested the functionality and flexibility for the new network patch. This was done on the getNextMessage(), sendMessage() and connectToRoom() functions. This includes payload size testing, jitter, and delay changes.
+* Test 2 - Tested profile syncing with the new settings menu. To do this I had a client connect at random times during a conversation to see if the profiles would still sync. 
+* Test 3 - Tested the new message type "profile" for the client/server protocol parsing functions. The test attempts to validate that the message is always parsed correctly even with unexpected data inserted. 
 
 Eliga Franks
 * Test 1 - Stress tested connecting to the server. Set up a script to connect and disconnect multiple users at once.

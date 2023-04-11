@@ -556,3 +556,81 @@ James Piangno
 ![image](https://user-images.githubusercontent.com/56270807/228725477-71e18628-be2d-4a76-a245-7abfe0de5cef.png)
 
 
+# Sprint 7
+In this sprint, we worked to clean and polish our app. This includes finishing the GUI, testing all relevant components and completing documentation. 
+  
+This includes the following tasks:
+* Video Editing
+* Video Filming 
+* GUI Testing
+* Encryption Testing
+* Connection Testing
+* Github Cleanup and Final Documentation
+* Finalizing Emojis
+* GUI Error Handling
+* GUI Flow Testing
+
+### Backlog
+The tasks we worked on for this sprint focused on polish, cleanup and finalizing of features and documentation.
+ 
+| Estimated Total Effort  | Actual Total Effort | Total Combined Work Time |
+| ------------- | ------------- | ------------- |
+| Medium | Medium  | TBD hrs  |
+
+### Completed Tasks:
+
+| Task  | Category | Priority | Effort | User Story | Acceptance Criteria |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Video Editing | Documentation  | High  | Large | As a stakeholder, I want a well put together video | Polished and complete video included all needed elements.  |
+| GUI Usability and Consistency  | Testing  | High  | Large | As a developer, I want a fully functional and usable GUI | All parts of GUI are functional and have consistent formatting  |
+| Encryption Consistency and Versatility  | Testing  | High  | Large | As a developer, I want a our encryption class to be fully functional and account of all reasonable use cases  | Encrypt class is fully functional for all types of inputs  |
+| Basic Connection Stability  | Testing  | High  | Medium | As a developer, I want our basic connection to be consistent and stable | Server and client are able to reliably make a connection, which is stable  |
+| Final Github Cleanup | Documentation  | High  | Large | As a developer, I want proper documentation and a well setup github | Github has all projects, issues and milestones in order. Wiki must include all needed elements  |
+| Final Video  | Documentation  | High  | Large | As a developer, I want our video to include a showcase of the entire application | Video contains all require portions and shows off full functionality of the app  |
+| GUI Error Handling  | Coding  | High  | Large | As a developer, I want our GUI to be able to handle and recover from errors | GUI includes handling for errors and recovery if possible  |
+| GUI Flow  | Testing  | Medium  | Medium | As a developer, I want our GUI to have a smooth flow and be intuitive | GUI is easy to use and straightforward  |
+
+
+### Efforts and Priorities
+Our main priorities for this sprint were to clean and polish our app. We need to ensure all major components function as expected, including connection, encryption and GUI. In addition, we will focus on preparing the final video and documentation.
+
+    
+### Team Assignments
+- Product Owner: Conner Tucker
+- Project Manager: Kate Sharp
+- Developer: Dawson Jones
+- Developer: Joel Roth
+- Developer: Eliga Franks
+- Developer: Declan Oberzan
+- Developer: Sian Tuang 
+
+#### Video Editing
+_Kate Sharp | Total Time: TBD hrs_ <br />
+TBD
+
+#### TBD
+_TBD | Total Time: TBD hrs_ <br />
+TBD  
+
+#### TBD
+_TBD | Total Time: TBD hrs_ <br />
+TBD  
+
+#### TBD
+_TBD | Total Time: TBD hrs_ <br />
+TBD  
+   
+#### TBD
+_TBD | Total Time: TBD hrs_ <br />
+TBD  
+
+#### TBD
+_TBD | Total Time: TBD hrs_ <br />
+TBD  
+
+### Final Video
+
+Link: TBD
+
+### Burndown
+TBD

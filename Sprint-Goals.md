@@ -608,23 +608,43 @@ Our main priorities for this sprint were to clean and polish our app. We need to
 _Kate Sharp | Total Time: TBD hrs_ <br />
 TBD
 
-#### TBD
-_TBD | Total Time: TBD hrs_ <br />
+#### GUI Error Handling
+_Dawson Jones | Total Time: TBD hrs_ <br />
 TBD  
 
-#### TBD
-_TBD | Total Time: TBD hrs_ <br />
-TBD  
+#### Prep for Final Sprint
+_Conner Tucker | Total Time: 4 hrs_ <br />
+Included creating issues and documentation for this sprint.   
 
-#### TBD
+#### Overall File Transfer Handling
 _TBD | Total Time: TBD hrs_ <br />
 TBD  
    
-#### TBD
+#### GUI Flow
 _TBD | Total Time: TBD hrs_ <br />
 TBD  
 
-#### TBD
+#### Received Message Scanning for Emojis
+_TBD | Total Time: TBD hrs_ <br />
+TBD  
+
+#### Final Video
+_All | Total Time: TBD hrs_ <br />
+TBD  
+
+#### Final Github Clean Up
+_Conner Tucker | Total Time: TBD hrs_ <br />
+TBD  
+
+#### Basic Connection Stability
+_TBD | Total Time: TBD hrs_ <br />
+TBD  
+
+#### Encryption Consistency and Versatility
+_TBD | Total Time: TBD hrs_ <br />
+TBD  
+
+#### GUI Usability and Consistency
 _TBD | Total Time: TBD hrs_ <br />
 TBD  
 
